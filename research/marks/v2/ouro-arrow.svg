@@ -1,0 +1,5 @@
+<svg viewBox="0 0 220 220" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Stafford's List mark: a geometric ouroboros">
+  <path fill="#191813" d="M 152.5 36.39 A 85 85 0 1 1 61.25 40.37 L 85.12 31.1 L 110 30.75 L 110 37.25 L 89.17 43.93 L 71.57 55.12 A 67 67 0 1 0 143.5 51.98 Z"/>
+  <path fill="#191813" d="M 160.85 53.52 L 151.43 25.06 L 120.48 24.64 L 137.02 35.76 L 134.97 41.4 L 119.12 45.14 L 135.21 58.32 Z"/>
+  <circle fill="#C34F1F" cx="148.5" cy="37.6" r="5.5"/>
+</svg>

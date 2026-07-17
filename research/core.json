@@ -1,0 +1,926 @@
+[
+  {
+    "slug": "thrive-holdings",
+    "name": "Thrive Holdings",
+    "classification": "core",
+    "editorialRank": 1,
+    "descriptor": "Holding company spun out of Thrive Capital that owns accounting and IT-services platforms and builds AI inside them with OpenAI.",
+    "summary": "Thrive Holdings acquires and operates established American service businesses — so far through two platforms, Current (accounting and tax) and Shield Technology Partners (managed IT) — and develops domain-specific AI inside those operations rather than selling software to outsiders. Formed as an offshoot of Thrive Capital in 2025 with roughly $1B in initial capital, it counts OpenAI as an equity holder, with OpenAI engineers embedded in portfolio companies.",
+    "website": "https://www.thriveholdings.com/info",
+    "hq": "New York, NY, US",
+    "founded": 2025,
+    "geography": "United States",
+    "vertical": "Business services (multi)",
+    "subverticals": [
+      "Accounting & tax",
+      "Managed IT services"
+    ],
+    "parent": null,
+    "founders": [
+      {
+        "name": "Joshua Kushner",
+        "role": "Founder (also founder and CEO of Thrive Capital)"
+      }
+    ],
+    "investors": [
+      "Thrive Capital and its backers (~$1B initial)",
+      "OpenAI (equity stake, Dec 2025)"
+    ],
+    "scores": {
+      "operatingControl": 2,
+      "proprietaryContext": 2,
+      "actuatorControl": 2,
+      "liability": 1,
+      "productionAI": 2,
+      "maCompounding": 2
+    },
+    "scoreNotes": {
+      "liability": "Customer-facing obligations sit with the operating platforms, not the parent — the parent's liability surface is indirect, though it owns the entities that hold it.",
+      "productionAI": "Tax AI, built with OpenAI, processed roughly 7,000 returns in the 2025 season at Current with reported 31% time savings — among the best-evidenced production deployments in this directory."
+    },
+    "confidence": "high",
+    "lastVerified": "2026-07-15",
+    "loop": {
+      "sensors": "Operational data from accounting firms and MSPs: engagements, tickets, filings, client communications.",
+      "context": "Firm-level workflow knowledge across dozens of acquired practices; the working files of regulated professional services.",
+      "intelligence": "Domain-specific models and agents built with embedded OpenAI engineering teams (e.g. Tax AI).",
+      "actuators": "The platforms' own accountants, IT engineers, and software — Thrive controls the workforce doing the work.",
+      "feedback": "Return acceptance, ticket resolution, client retention across the portfolio.",
+      "outcome": "Completed tax returns, audits, and managed IT environments owed to end clients by its platforms."
+    },
+    "acquisitions": [
+      {
+        "target": "Current (fka Crete Professionals Alliance) — accounting platform",
+        "date": "2025",
+        "status": "closed",
+        "note": "Operating platform; itself a serial acquirer of accounting firms."
+      },
+      {
+        "target": "Shield Technology Partners — managed-IT platform",
+        "date": "2025-06",
+        "status": "closed",
+        "note": "Launched with ZBS Partners with $100M+ initial funding; a serial acquirer of MSPs."
+      }
+    ],
+    "aiDeployment": {
+      "systems": [
+        "Tax AI (with OpenAI/Codex, deployed at Current)",
+        "Domain-specific models built inside portfolio companies"
+      ],
+      "status": "In production within portfolio platforms",
+      "evidence": "OpenAI's own announcement of its stake and embedded teams; Forbes and Bloomberg reporting on Tax AI usage and the $100M Shield expansion."
+    },
+    "editorial": {
+      "qualifies": "This is the archetype the category was named for: a permanent holding company that buys the operating businesses, owns the customer relationships and the workforce, and builds AI into the delivery loop rather than around it. The OpenAI equity relationship — capability flowing in, deployment evidence flowing out — is so far unique in the cohort.",
+      "caveats": "The parent is young and most operating evidence lives at the platform level (see Current and Shield). A reported ~$2B raise from SoftBank, Altimeter, and D1 was described as in progress, not closed, as of mid-2026.",
+      "openQuestions": [
+        "How much operational control does the parent exert versus its platforms?",
+        "Will the model extend beyond accounting and IT services, and how fast?",
+        "Has the reported ~$2B round closed, and on what terms?"
+      ]
+    },
+    "sources": [
+      {
+        "label": "thriveholdings.com",
+        "url": "https://www.thriveholdings.com/info",
+        "type": "company"
+      },
+      {
+        "label": "OpenAI: partnership and investment announcement",
+        "url": "https://openai.com/index/thrive-holdings/",
+        "type": "press"
+      },
+      {
+        "label": "Forbes on the $1B accounting bet",
+        "url": "https://www.forbes.com/sites/annatong/2026/06/02/thrive-holdings-to-bet-1-billion-on-ai-powered-accounting-roll-up/",
+        "type": "news"
+      },
+      {
+        "label": "Bloomberg on the Shield expansion",
+        "url": "https://www.bloomberg.com/news/articles/2026-02-02/thrive-holdings-makes-a-100-million-bet-on-ai-for-it-help",
+        "type": "news"
+      }
+    ],
+    "note": "Owns Current and Shield; builds AI inside them with OpenAI."
+  },
+  {
+    "slug": "current",
+    "name": "Current",
+    "aka": [
+      "Crete Professionals Alliance"
+    ],
+    "classification": "core",
+    "editorialRank": 2,
+    "descriptor": "Thrive Holdings' accounting platform: ~48 partner firms running AI agents inside tax and advisory delivery.",
+    "summary": "Current — rebranded from Crete Professionals Alliance in June 2026 — acquires and partners with independent US accounting firms and deploys AI inside their tax and advisory work. Its Tax AI system, built with Thrive Holdings and OpenAI, processed roughly 7,000 returns in the 2025 season with a reported 31% time savings. Firms keep their brands and leadership under an alternative practice structure.",
+    "website": "https://www.current.co/",
+    "hq": "New York, NY, US",
+    "founded": 2023,
+    "geography": "United States",
+    "vertical": "Accounting & tax",
+    "parent": "thrive-holdings",
+    "founders": [
+      {
+        "name": "Steve Stagner",
+        "role": "CEO"
+      },
+      {
+        "name": "Jake Sloane",
+        "role": "Co-founder (ZBS Partners)"
+      },
+      {
+        "name": "Frank Zhang",
+        "role": "Co-founder (ZBS Partners)"
+      }
+    ],
+    "investors": [
+      "Thrive Holdings",
+      "OpenAI (strategic partner via Thrive Holdings)"
+    ],
+    "scores": {
+      "operatingControl": 2,
+      "proprietaryContext": 2,
+      "actuatorControl": 2,
+      "liability": 2,
+      "productionAI": 2,
+      "maCompounding": 2
+    },
+    "scoreNotes": {
+      "operatingControl": "Deals use an alternative practice structure: partner firms retain equity, brand, and leadership while the platform controls the non-attest business — press consistently describes the firms as acquired.",
+      "liability": "Tax returns and advisory work are regulated deliverables owed to clients.",
+      "productionAI": "The best third-party-evidenced production deployment in this directory: ~7,000 returns through Tax AI in one season."
+    },
+    "confidence": "high",
+    "lastVerified": "2026-07-15",
+    "loop": {
+      "sensors": "Client books, filings, correspondence, and workpapers across ~48 partner firms in ~39 states.",
+      "context": "The working knowledge of mid-market American accounting practices — exceptions, client histories, seasonal load.",
+      "intelligence": "Tax AI and successor agents built with OpenAI tooling.",
+      "actuators": "The firms' own CPAs and staff, plus software that prepares and moves work product.",
+      "feedback": "Return outcomes, review corrections, client retention, measured preparation time.",
+      "outcome": "Completed, signed tax returns and advisory deliverables owed to clients."
+    },
+    "acquisitions": [
+      {
+        "target": "Accuity (Hawaii)",
+        "date": "2025-11",
+        "status": "closed",
+        "note": "30th partner firm; first beyond the continental US."
+      },
+      {
+        "target": "Legacy Valuations & Forensics (Hauppauge, NY)",
+        "date": "2025-12",
+        "status": "closed"
+      },
+      {
+        "target": "Force 10 Partners (restructuring advisory)",
+        "date": "2026-01",
+        "status": "closed"
+      },
+      {
+        "target": "BFJ",
+        "date": "2026-03",
+        "status": "closed"
+      }
+    ],
+    "aiDeployment": {
+      "systems": [
+        "Tax AI (built with Thrive Holdings and OpenAI, using Codex)"
+      ],
+      "status": "In production during the 2025 tax season; expanding",
+      "evidence": "Reported ~7,000 returns processed with 31% time savings (Forbes); rebrand announcement details the AI-enabled operating model."
+    },
+    "editorial": {
+      "qualifies": "The clearest single example of the model working end to end: repeated acquisitions of regulated service firms, AI deployed in the central deliverable (tax preparation), and the platform retaining responsibility for the outcome. It earns the directory's highest fit score.",
+      "caveats": "Firm counts vary by source — the June 2026 rebrand release says almost 30 partner firms while Forbes and current.co say 48. The alternative practice structure means ownership is more layered than a simple buyout.",
+      "openQuestions": [
+        "How much equity do partner firms retain on average, and who controls attest work?",
+        "Does the 31% time-savings figure hold across firms and return types?"
+      ]
+    },
+    "sources": [
+      {
+        "label": "current.co",
+        "url": "https://www.current.co/",
+        "type": "company"
+      },
+      {
+        "label": "Rebrand announcement (Business Wire)",
+        "url": "https://www.businesswire.com/news/home/20260602293257/en/Crete-Professionals-Alliance-Rebrands-as-Current-to-Equip-Independent-Accounting-Firms-to-Compete-at-Enterprise-Scale",
+        "type": "press"
+      },
+      {
+        "label": "Forbes on Tax AI and the roll-up",
+        "url": "https://www.forbes.com/sites/annatong/2026/06/02/thrive-holdings-to-bet-1-billion-on-ai-powered-accounting-roll-up/",
+        "type": "news"
+      },
+      {
+        "label": "Accounting Today on the rebrand",
+        "url": "https://www.accountingtoday.com/news/crete-professionalls-alliance-rebrands-as-current",
+        "type": "news"
+      }
+    ],
+    "note": "~48 partner accounting firms; Tax AI processed ~7,000 returns in 2025."
+  },
+  {
+    "slug": "shield-technology-partners",
+    "name": "Shield Technology Partners",
+    "classification": "core",
+    "editorialRank": 3,
+    "descriptor": "Thrive Holdings' MSP platform: majority stakes in regional IT providers, AI embedded in service delivery.",
+    "summary": "Shield Technology Partners is a national managed-IT-services platform launched in June 2025 by Thrive Holdings and ZBS Partners with more than $100M in initial funding. It takes majority stakes — reported at 60–90% — in regional MSPs, which keep their brands and leadership, and embeds an AI-enabled operations platform in diagnostics, ticket handling, and proactive support. By February 2026 it reported nine partner MSPs, 1,500+ customers, and $100M+ annual revenue.",
+    "website": "https://shieldtp.com/",
+    "hq": null,
+    "founded": 2025,
+    "geography": "United States",
+    "vertical": "Managed IT services",
+    "parent": "thrive-holdings",
+    "founders": [
+      {
+        "name": "Jim Siders",
+        "role": "CEO"
+      },
+      {
+        "name": "Jake Sloane",
+        "role": "Co-founder"
+      },
+      {
+        "name": "Frank Zhang",
+        "role": "Co-founder"
+      },
+      {
+        "name": "Casey Botts",
+        "role": "Co-founder"
+      }
+    ],
+    "investors": [
+      "Thrive Holdings ($100M+ at launch; further $100M in Feb 2026)",
+      "ZBS Partners"
+    ],
+    "scores": {
+      "operatingControl": 2,
+      "proprietaryContext": 2,
+      "actuatorControl": 2,
+      "liability": 2,
+      "productionAI": 1,
+      "maCompounding": 2
+    },
+    "scoreNotes": {
+      "operatingControl": "Majority stakes reported at 60–90%; acquired MSPs keep their own brands, so Shield calls them partners.",
+      "productionAI": "An AI operations platform is described with OpenAI engineering support, but deployment depth is not yet independently evidenced the way Current's Tax AI is."
+    },
+    "confidence": "high",
+    "lastVerified": "2026-07-15",
+    "loop": {
+      "sensors": "Monitoring, ticketing, and telemetry across managed client environments.",
+      "context": "The configuration history, failure modes, and client-specific quirks of 1,500+ managed environments.",
+      "intelligence": "AI-enabled operations platform for diagnostics and ticket handling, built with Thrive/OpenAI engineering support.",
+      "actuators": "MSP engineers and remote-management tooling with standing authority to change client systems.",
+      "feedback": "Resolution times, uptime, incident recurrence, client retention.",
+      "outcome": "Working IT environments — an ongoing uptime and security obligation to each client."
+    },
+    "acquisitions": [
+      {
+        "target": "ClearFuze Networks",
+        "date": "2025-06",
+        "status": "closed",
+        "note": "Founding partner MSP."
+      },
+      {
+        "target": "IronOrbit",
+        "date": "2025-06",
+        "status": "closed",
+        "note": "Founding partner MSP."
+      },
+      {
+        "target": "Delval Technology Solutions",
+        "date": "2025-06",
+        "status": "closed",
+        "note": "Founding partner MSP."
+      },
+      {
+        "target": "OneNet Global",
+        "date": "2025-06",
+        "status": "closed",
+        "note": "Founding partner MSP."
+      }
+    ],
+    "aiDeployment": {
+      "systems": [
+        "Unnamed AI-enabled operations platform (diagnostics, ticket handling, proactive support)"
+      ],
+      "status": "Deployed across partner MSPs; depth not independently verified",
+      "evidence": "Launch and follow-on funding announcements; Bloomberg and SiliconANGLE coverage."
+    },
+    "editorial": {
+      "qualifies": "Managed IT is close to an ideal substrate for the model — the MSP already holds standing authority to act on client systems, so AI installed in its workflows inherits real actuator access. Shield has repeated acquisitions, majority control, and a well-capitalized parent building the intelligence layer.",
+      "caveats": "Public evidence of what the AI platform actually does in production is thinner than at sibling platform Current. HQ and some structural details are not published.",
+      "openQuestions": [
+        "What does the operations platform autonomously handle today versus assist with?",
+        "What are the actual ownership percentages per partner MSP?"
+      ]
+    },
+    "sources": [
+      {
+        "label": "shieldtp.com",
+        "url": "https://shieldtp.com/about",
+        "type": "company"
+      },
+      {
+        "label": "Launch announcement (Business Wire)",
+        "url": "https://www.businesswire.com/news/home/20250605512954/en/Thrive-Holdings-ZBS-Partners-Launch-Shield-Technology-Partners-an-AI-enabled-Platform-for-IT-Services-Businesses-with-over-$100M-in-Initial-Funding",
+        "type": "press"
+      },
+      {
+        "label": "$100M follow-on (Business Wire)",
+        "url": "https://www.businesswire.com/news/home/20260202196878/en/Shield-Raises-$100-Million-From-Thrive-Holdings-to-Accelerate-the-Growth-of-its-IT-Services-Platform",
+        "type": "press"
+      },
+      {
+        "label": "SiliconANGLE coverage",
+        "url": "https://siliconangle.com/2026/02/02/shield-raises-100m-acquire-managed-service-providers/",
+        "type": "news"
+      }
+    ],
+    "note": "Majority stakes in nine reported regional MSPs; 1,500+ customers."
+  },
+  {
+    "slug": "long-lake",
+    "name": "Long Lake",
+    "aka": [
+      "Long Lake Management Holdings"
+    ],
+    "classification": "core",
+    "editorialRank": 4,
+    "descriptor": "~30 acquired US service businesses, from HOA management to the announced $6.3B Amex GBT take-private.",
+    "summary": "Long Lake has acquired roughly 30 American service businesses since late 2023 — beginning with homeowners-association and community management and expanding into architecture, HR services, specialty tax, and construction — and applies AI to their operations. In May 2026 it announced its most ambitious deal by far: a $6.3B take-private of American Express Global Business Travel, backed by General Catalyst and Alpha Wave.",
+    "website": "https://llmh.com/",
+    "hq": "New York, NY, US",
+    "founded": 2023,
+    "geography": "United States",
+    "vertical": "Business services (multi)",
+    "subverticals": [
+      "Community management",
+      "Corporate travel",
+      "Professional services"
+    ],
+    "parent": null,
+    "founders": [
+      {
+        "name": "Alexander Taubman",
+        "role": "Co-founder & CEO"
+      }
+    ],
+    "investors": [
+      "General Catalyst",
+      "Alpha Wave Global",
+      "Thrive Capital",
+      "Lightscape Partners"
+    ],
+    "scores": {
+      "operatingControl": 2,
+      "proprietaryContext": 2,
+      "actuatorControl": 2,
+      "liability": 2,
+      "productionAI": 1,
+      "maCompounding": 2
+    },
+    "scoreNotes": {
+      "productionAI": "Trade coverage describes an internal AI platform (Nexus) and tools for board-meeting prep and admin automation; independent evidence of depth is limited.",
+      "maCompounding": "~30 closed acquisitions reported, though most targets are not individually named in public coverage."
+    },
+    "confidence": "medium",
+    "lastVerified": "2026-07-15",
+    "loop": {
+      "sensors": "The administrative flow of community management: board meetings, work orders, assessments, vendor relationships.",
+      "context": "Local operating knowledge of hundreds of managed communities — the kind of information that never appears in datasets.",
+      "intelligence": "Nexus, a proprietary internal AI platform, per trade coverage.",
+      "actuators": "Employed property managers, service staff, and back-office software across owned businesses.",
+      "feedback": "Homeowner satisfaction, board retention, operating margins per community.",
+      "outcome": "Managed communities and delivered professional services the operating companies are contractually responsible for."
+    },
+    "acquisitions": [
+      {
+        "target": "American Express Global Business Travel (Amex GBT)",
+        "date": "2026-05",
+        "status": "announced",
+        "note": "$6.3B take-private at $9.50/share; expected to close H2 2026. Announced, not closed."
+      },
+      {
+        "target": "~30 service businesses (HOA management, architecture, HR services, specialty tax, construction)",
+        "date": "2024",
+        "status": "reported",
+        "note": "Aggregate reported by TechCrunch, CNBC and others; individual targets largely unnamed."
+      }
+    ],
+    "aiDeployment": {
+      "systems": [
+        "Nexus (internal AI platform, per trade coverage)",
+        "AI tools for HOA board-meeting prep and admin automation"
+      ],
+      "status": "Deployed internally; depth not independently verified",
+      "evidence": "TechCrunch, CNBC, and General Catalyst portfolio materials."
+    },
+    "editorial": {
+      "qualifies": "Repeated control acquisitions in unglamorous, context-dense service niches — precisely the terrain the thesis predicts — with top-tier capital behind it. The Amex GBT bid, if it closes, would be the largest test yet of whether the model scales to enterprise-grade operations.",
+      "caveats": "The company publishes almost nothing; llmh.com is a single sparse page. Most of what is known arrives via investors and press. The Amex GBT transaction is announced, not closed, and materially changes the company's profile either way.",
+      "openQuestions": [
+        "Does the Amex GBT take-private close on announced terms?",
+        "What does Nexus actually automate today across the portfolio?",
+        "Which of the ~30 acquisitions are majority-owned versus controlled through other structures?"
+      ]
+    },
+    "sources": [
+      {
+        "label": "llmh.com",
+        "url": "https://llmh.com/",
+        "type": "company"
+      },
+      {
+        "label": "Amex GBT press release",
+        "url": "https://www.amexglobalbusinesstravel.com/press-releases/long-lake-agrees-to-acquire-amex-gbt-with-support-from-general-catalyst-and-alpha-wave/",
+        "type": "press"
+      },
+      {
+        "label": "TechCrunch on AI-infused roll-ups",
+        "url": "https://techcrunch.com/2025/05/23/khosla-ventures-among-vcs-experimenting-with-ai-infused-roll-ups-of-mature-companies/",
+        "type": "news"
+      },
+      {
+        "label": "CNBC on the buyout playbook",
+        "url": "https://www.cnbc.com/2026/06/08/silicon-valleys-new-buyout-playbook-is-hitting-wall-street.html",
+        "type": "news"
+      }
+    ],
+    "note": "~30 acquired service businesses; announced $6.3B Amex GBT take-private."
+  },
+  {
+    "slug": "eudia",
+    "name": "Eudia",
+    "classification": "core",
+    "editorialRank": 5,
+    "descriptor": "Legal AI platform married to owned delivery: two acquired ALSPs and an Arizona-licensed AI-enabled law firm.",
+    "summary": "Eudia combines an enterprise legal-AI platform with legal-services organizations it actually owns: Johnson Hana, the Dublin alternative legal services provider it acquired in July 2025, Maryland-based Out-House, acquired that October, and Eudia Counsel, an AI-enabled law firm approved under Arizona's Alternative Business Structure program. It sells completed legal work to Fortune 500 clients on fixed-fee models rather than software licenses.",
+    "website": "https://www.eudia.com/",
+    "hq": "Palo Alto, CA, US",
+    "founded": 2023,
+    "geography": "United States",
+    "vertical": "Legal services",
+    "parent": null,
+    "founders": [
+      {
+        "name": "Omar Haroun",
+        "role": "Co-founder & CEO"
+      },
+      {
+        "name": "Ashish Agrawal",
+        "role": "Co-founder"
+      },
+      {
+        "name": "David Van Reyk",
+        "role": "Co-founder"
+      }
+    ],
+    "investors": [
+      "General Catalyst ($105M Series A, ~$75M earmarked for acquisitions)",
+      "Floodgate",
+      "Sierra Ventures"
+    ],
+    "scores": {
+      "operatingControl": 2,
+      "proprietaryContext": 2,
+      "actuatorControl": 2,
+      "liability": 2,
+      "productionAI": 2,
+      "maCompounding": 2
+    },
+    "scoreNotes": {
+      "liability": "Owes clients completed legal work through owned delivery organizations — including a regulated law-firm structure in Arizona.",
+      "productionAI": "The AI platform is the product's core, delivered through an owned workforce; named Fortune 500 clients support production status, though impact metrics are largely company-reported."
+    },
+    "confidence": "high",
+    "lastVerified": "2026-07-15",
+    "loop": {
+      "sensors": "The live legal workload of large enterprises: contracts, compliance queries, diligence rooms.",
+      "context": "Matter histories and client-specific playbooks accumulated inside owned ALSPs.",
+      "intelligence": "The 'Company Brain' platform — legal AI agents for contract review, compliance, and M&A diligence.",
+      "actuators": "300+ legal professionals at Johnson Hana, Out-House teams, and Eudia Counsel attorneys.",
+      "feedback": "Matter outcomes and fixed-fee economics — the margin is the measurement.",
+      "outcome": "Completed legal work product owed to clients, with professional responsibility attached."
+    },
+    "acquisitions": [
+      {
+        "target": "Johnson Hana (Dublin ALSP, 300+ legal professionals)",
+        "date": "2025-07",
+        "status": "closed"
+      },
+      {
+        "target": "Out-House (Maryland ALSP)",
+        "date": "2025-10",
+        "status": "closed"
+      }
+    ],
+    "aiDeployment": {
+      "systems": [
+        "Company Brain platform / legal AI agents",
+        "Eudia Counsel (AI-enabled law firm, Arizona ABS program)"
+      ],
+      "status": "In production with Fortune 500 clients",
+      "evidence": "Acquisition press releases; Artificial Lawyer interview coverage; named enterprise clients."
+    },
+    "editorial": {
+      "qualifies": "Legal services are the maximal liability surface — regulated deliverables with professional responsibility — and Eudia deliberately acquired that surface rather than selling around it. Two closed ALSP acquisitions plus a regulated law-firm structure make the loop ownership concrete, not aspirational.",
+      "caveats": "Fixed-fee AI-augmented delivery is margin-risky if the AI underperforms; public evidence of unit economics is company-reported. The Arizona ABS structure is jointly owned with licensed attorneys, which bounds control of the practice of law itself.",
+      "openQuestions": [
+        "What share of delivered work is AI-produced versus human-produced today?",
+        "Do fixed-fee engagements carry remedies if quality slips?"
+      ]
+    },
+    "sources": [
+      {
+        "label": "eudia.com",
+        "url": "https://www.eudia.com/",
+        "type": "company"
+      },
+      {
+        "label": "Johnson Hana acquisition (PR Newswire)",
+        "url": "https://www.prnewswire.com/news-releases/eudia-acquires-johnson-hana-to-build-worlds-first-ai-augmented-human-workforce-302499622.html",
+        "type": "press"
+      },
+      {
+        "label": "Out-House acquisition (PR Newswire)",
+        "url": "https://www.prnewswire.com/news-releases/eudia-acquires-out-house-deepening-ai-augmented-legal-expertise-and-fortune-500-client-reach-302592501.html",
+        "type": "press"
+      },
+      {
+        "label": "Artificial Lawyer interview",
+        "url": "https://www.artificiallawyer.com/2025/10/23/eudia-buys-alsp-out-house-omar-haroun-talks-strategy/",
+        "type": "interview"
+      }
+    ],
+    "note": "Owns two acquired ALSPs and co-owns an Arizona ABS law firm; sells completed legal work."
+  },
+  {
+    "slug": "crescendo",
+    "name": "Crescendo",
+    "classification": "core",
+    "editorialRank": 6,
+    "descriptor": "AI-native CX company that acquired BPO PartnerHero and sells outcome-based customer support.",
+    "summary": "Crescendo pairs its own AI platform with the roughly 3,000-person customer-operations workforce it gained by acquiring PartnerHero in October 2024, and sells customer experience as an outcome — resolution — rather than as software seats or labor hours. It was incubated at General Catalyst and is led by former Zendesk executive Matt Price.",
+    "website": "https://www.crescendo.ai/",
+    "hq": "San Francisco, CA, US",
+    "founded": 2024,
+    "geography": "United States",
+    "vertical": "Customer experience & BPO",
+    "parent": null,
+    "founders": [
+      {
+        "name": "Matt Price",
+        "role": "Co-founder & CEO (formerly Zendesk)"
+      },
+      {
+        "name": "Andy Lee",
+        "role": "Co-founder"
+      },
+      {
+        "name": "Anand Chandrasekaran",
+        "role": "Co-founder"
+      },
+      {
+        "name": "Slava Zhakov",
+        "role": "Co-founder"
+      }
+    ],
+    "investors": [
+      "General Catalyst (incubated; led ~$50M financing at ~$500M valuation)"
+    ],
+    "scores": {
+      "operatingControl": 2,
+      "proprietaryContext": 2,
+      "actuatorControl": 2,
+      "liability": 2,
+      "productionAI": 2,
+      "maCompounding": 1
+    },
+    "scoreNotes": {
+      "liability": "Outcome-based contracts mean Crescendo owes resolved customer interactions, not tool access.",
+      "maCompounding": "One major closed acquisition (PartnerHero). The loop is owned; the compounding-through-M&A engine is not yet demonstrated."
+    },
+    "confidence": "high",
+    "lastVerified": "2026-07-15",
+    "loop": {
+      "sensors": "Every customer conversation across chat, voice, and email for 200+ client brands.",
+      "context": "Brand-specific policies, edge cases, and resolution histories accumulated inside an owned delivery organization.",
+      "intelligence": "Crescendo AI Suite: assistants for chat/voice/email, operational AI, CX insights, expert assist.",
+      "actuators": "AI assistants resolving directly, plus ~3,000 CX professionals it employs.",
+      "feedback": "Resolution rates, CSAT, and escalation patterns feeding model improvement.",
+      "outcome": "Resolved customer interactions, priced as outcomes."
+    },
+    "acquisitions": [
+      {
+        "target": "PartnerHero (customer-operations BPO, ~3,000 professionals, 200+ clients)",
+        "date": "2024-10",
+        "status": "closed"
+      }
+    ],
+    "aiDeployment": {
+      "systems": [
+        "Crescendo AI Suite (AI Assistants, Operational AI, CX Insights, Expert Assist)"
+      ],
+      "status": "In production across client base",
+      "evidence": "Acquisition and financing announcements; founder interviews describing outcome-based pricing."
+    },
+    "editorial": {
+      "qualifies": "Buying PartnerHero inverted the usual CX-AI pitch: instead of selling deflection software to BPOs, Crescendo owns the BPO, the customer relationships, and the humans who catch what the AI cannot — and it prices on outcomes, which is the liability test passed on purpose.",
+      "caveats": "One acquisition makes it an operator-heavy core case; whether it continues acquiring or scales organically will determine if the rollup label keeps fitting.",
+      "openQuestions": [
+        "What share of interactions are resolved autonomously today?",
+        "Is further M&A planned, or was PartnerHero a one-time actuator purchase?"
+      ]
+    },
+    "sources": [
+      {
+        "label": "crescendo.ai",
+        "url": "https://www.crescendo.ai/",
+        "type": "company"
+      },
+      {
+        "label": "PartnerHero acquisition (GlobeNewswire)",
+        "url": "https://www.globenewswire.com/news-release/2024/10/02/2957175/0/en/Crescendo-Acquires-Customer-Operations-Innovator-PartnerHero.html",
+        "type": "press"
+      },
+      {
+        "label": "General Catalyst on creating Crescendo",
+        "url": "https://www.generalcatalyst.com/stories/our-creation-of-crescendo",
+        "type": "press"
+      },
+      {
+        "label": "Founder interview (Pulse2)",
+        "url": "https://pulse2.com/crescendo-profile-matt-price-interview/",
+        "type": "interview"
+      }
+    ],
+    "note": "Acquired the BPO PartnerHero; prices customer support on outcomes."
+  },
+  {
+    "slug": "dwelly",
+    "name": "Dwelly",
+    "aka": [
+      "Dwelly Group"
+    ],
+    "classification": "core",
+    "editorialRank": 7,
+    "descriptor": "UK lettings roll-up: acquired agencies kept their brands, operations moved onto Dwelly's AI platform.",
+    "summary": "Dwelly acquires UK residential letting agencies — Lime Property, Number 1 Letting, Sheldon Bosley Knight's lettings arm, Brookdale, and others — keeps local brands and staff, and moves the underlying landlord, tenant, repair, and compliance workflows onto its AI-powered operating system. It manages 10,000+ properties and raised £69M in equity and debt in February 2026, led by General Catalyst.",
+    "website": "https://www.dwelly.group/",
+    "hq": "London, UK",
+    "founded": 2023,
+    "geography": "United Kingdom",
+    "vertical": "Property management",
+    "subverticals": [
+      "Residential lettings"
+    ],
+    "parent": null,
+    "founders": [
+      {
+        "name": "Ilya Drozdov",
+        "role": "Co-founder & CEO (ex-Uber)"
+      },
+      {
+        "name": "Dan Lifshits",
+        "role": "Co-founder, COO (ex-Gett)"
+      },
+      {
+        "name": "Dmitry Khanukov",
+        "role": "Co-founder & CTO"
+      }
+    ],
+    "investors": [
+      "General Catalyst (led £32M equity, Feb 2026)",
+      "Begin Capital",
+      "s16vc",
+      "Trinity Capital ($50M debt facility)"
+    ],
+    "scores": {
+      "operatingControl": 2,
+      "proprietaryContext": 2,
+      "actuatorControl": 2,
+      "liability": 2,
+      "productionAI": 1,
+      "maCompounding": 2
+    },
+    "scoreNotes": {
+      "productionAI": "The platform handles tenant communications, verification, offers, and maintenance triage; impact metrics are largely company-reported so far.",
+      "maCompounding": "At least nine named acquisitions since 2024, accelerating through 2026."
+    },
+    "confidence": "high",
+    "lastVerified": "2026-07-15",
+    "loop": {
+      "sensors": "Tenant and landlord communications, maintenance reports, viewings, and arrears signals across 10,000+ tenancies.",
+      "context": "Property-level and landlord-level history — the local knowledge letting agents traditionally hold in their heads.",
+      "intelligence": "Proprietary lettings operating system: communication handling, background verification, offer management, maintenance triage.",
+      "actuators": "Local agency staff and contractor networks, directed by the platform.",
+      "feedback": "Void periods, arrears, repair turnaround, landlord retention.",
+      "outcome": "Managed tenancies — a regulated, ongoing service obligation to landlords and tenants."
+    },
+    "acquisitions": [
+      {
+        "target": "Lime Property (Hull, ~1,000 properties)",
+        "date": "2024-09",
+        "status": "closed"
+      },
+      {
+        "target": "Number 1 Letting (West Yorkshire)",
+        "date": "2025-07",
+        "status": "closed"
+      },
+      {
+        "target": "Sheldon Bosley Knight (lettings arm)",
+        "date": "2025-12",
+        "status": "closed"
+      },
+      {
+        "target": "Brookdale Property Management",
+        "date": "2026-01",
+        "status": "closed"
+      },
+      {
+        "target": "Settio",
+        "date": "2026",
+        "status": "closed",
+        "note": "Seventh 2026 deal; first overseas footprint."
+      },
+      {
+        "target": "Goodwin Property Services, Eden Harper, Albery Tyson, Move (Cheltenham)",
+        "date": "2025",
+        "status": "closed",
+        "note": "Additional reported acquisitions, 2025–2026."
+      }
+    ],
+    "aiDeployment": {
+      "systems": [
+        "Proprietary AI lettings operating system"
+      ],
+      "status": "In production across acquired agencies",
+      "evidence": "Fortune and UK trade coverage; Trinity Capital facility announcement."
+    },
+    "editorial": {
+      "qualifies": "A textbook execution in a context-dense, fragmented, regulated vertical: buy the local agencies (and their landlord relationships), keep the storefront, replace the plumbing. The acquisition cadence — seven deals in 2026 alone — is among the fastest in the cohort.",
+      "caveats": "AI-impact numbers are the company's own. Bloomberg-reported talks of a further $200M raise were unconfirmed as of mid-2026.",
+      "openQuestions": [
+        "What share of tenant interactions are resolved without human agents?",
+        "Does the model translate outside the UK's lettings structure (the Settio expansion will tell)?"
+      ]
+    },
+    "sources": [
+      {
+        "label": "dwelly.group",
+        "url": "https://www.dwelly.group/",
+        "type": "company"
+      },
+      {
+        "label": "Fortune on the £69M raise",
+        "url": "https://fortune.com/2026/02/25/dwelly-ai-roll-up-uk-lettings-agencies-real-estate-brokerages-93-million-new-venture-captial-funding-to-fuel-expansion/",
+        "type": "news"
+      },
+      {
+        "label": "The Negotiator on funding and deals",
+        "url": "https://thenegotiator.co.uk/news/agencies-people-news/dwelly-secures-69m-funding-for-lettings-acquisitions/",
+        "type": "news"
+      },
+      {
+        "label": "Trinity Capital facility announcement",
+        "url": "https://ir.trinitycapital.com/news-releases/news-release-details/trinity-capital-inc-provides-50-million-growth-capital-dwelly/",
+        "type": "press"
+      }
+    ],
+    "note": "9+ acquired UK letting agencies; 10,000+ properties on its platform."
+  },
+  {
+    "slug": "csc-generation",
+    "name": "CSC Generation",
+    "aka": [
+      "CSC Generation Enterprise"
+    ],
+    "classification": "core",
+    "editorialRank": 8,
+    "descriptor": "Retail holding company that buys distressed brands and rebuilds their operations on its own platform.",
+    "summary": "CSC Generation acquires distressed or underperforming retailers — Sur La Table, Backcountry, One Kings Lane, and others — and rebuilds merchandising, inventory, fulfillment, customer support, and returns on its own technology platform, most recently an agent-orchestrated system it calls Genesis. Founded in 2016, it predates the current wave and operates 13 brands with over $1B in revenue.",
+    "website": "https://cscgeneration.com/",
+    "hq": "Merrillville, IN, US",
+    "founded": 2016,
+    "geography": "North America",
+    "vertical": "Retail",
+    "subverticals": [
+      "Omnichannel retail"
+    ],
+    "parent": null,
+    "founders": [
+      {
+        "name": "Justin Yoshimura",
+        "role": "Founder, Chairman & CEO"
+      }
+    ],
+    "investors": [
+      "Altos Ventures",
+      "StepStone Group",
+      "Maveron",
+      "Conductive Ventures",
+      "Panasonic",
+      "Khosla Ventures"
+    ],
+    "scores": {
+      "operatingControl": 2,
+      "proprietaryContext": 2,
+      "actuatorControl": 2,
+      "liability": 2,
+      "productionAI": 1,
+      "maCompounding": 2
+    },
+    "scoreNotes": {
+      "liability": "Owns inventory, fulfillment, and the customer promise across its brands — retail liability is concrete.",
+      "productionAI": "Deep operational automation is long-established; how much of Genesis is agentic AI versus mature retail software is not independently evidenced."
+    },
+    "confidence": "high",
+    "lastVerified": "2026-07-15",
+    "loop": {
+      "sensors": "Sales, inventory, fulfillment, returns, and support signals across 13 brands.",
+      "context": "Category-level merchandising knowledge and customer histories acquired with each distressed brand.",
+      "intelligence": "Genesis (agent-orchestrated retail operating system), plus in-house data management and intelligence platforms.",
+      "actuators": "Owned inventory, warehouses, storefronts, pricing systems, and support operations.",
+      "feedback": "Sell-through, margin, return rates, support outcomes per brand.",
+      "outcome": "Goods delivered and honored to end customers across every acquired banner."
+    },
+    "acquisitions": [
+      {
+        "target": "DirectBuy",
+        "date": "2017",
+        "status": "closed",
+        "note": "May no longer be in the current brand portfolio."
+      },
+      {
+        "target": "Z Gallerie",
+        "date": "2019",
+        "status": "closed",
+        "note": "Out of bankruptcy, ~$20.3M; may no longer be in the current portfolio."
+      },
+      {
+        "target": "One Kings Lane",
+        "date": "2020",
+        "status": "closed",
+        "note": "From Bed Bath & Beyond."
+      },
+      {
+        "target": "Sur La Table",
+        "date": "2020",
+        "status": "closed",
+        "note": "Out of bankruptcy, ~$89M, JV with Marquee Brands."
+      },
+      {
+        "target": "Backcountry (incl. Competitive Cyclist, MotoSport, Steep & Cheap)",
+        "date": "2024",
+        "status": "closed"
+      }
+    ],
+    "aiDeployment": {
+      "systems": [
+        "Genesis (agent-orchestrated retail OS)",
+        "Data Management Platform",
+        "Data Intelligence Platform"
+      ],
+      "status": "Operational platform mature; agentic layer more recent",
+      "evidence": "Company materials; Business of Home and Retail Dive coverage."
+    },
+    "editorial": {
+      "qualifies": "The proof that the structure works predates the vocabulary: CSC has spent nearly a decade buying broken retailers and running them on its own operational stack — full ownership of inventory, fulfillment, and customer outcome, with repeated acquisitions compounding the platform.",
+      "caveats": "It began as a digital-rebuild consolidator, not an AI-native thesis; the cybernetic framing arrived later. Portfolio composition churns — some early acquisitions appear to have exited the brand list.",
+      "openQuestions": [
+        "What does Genesis autonomously decide today (pricing? inventory? support)?",
+        "What happened to DirectBuy and Z Gallerie ownership?"
+      ]
+    },
+    "sources": [
+      {
+        "label": "cscgeneration.com",
+        "url": "https://cscgeneration.com/",
+        "type": "company"
+      },
+      {
+        "label": "Backcountry acquisition (PR Newswire)",
+        "url": "https://www.prnewswire.com/news-releases/csc-generation-enterprise-acquires-backcountry-expanding-its-portfolio-of-consumer-centric-brands-302242908.html",
+        "type": "press"
+      },
+      {
+        "label": "Retail Dive on Backcountry",
+        "url": "https://www.retaildive.com/news/outdoor-retailer-backcountry-acquired-csc-generation/726575/",
+        "type": "news"
+      },
+      {
+        "label": "Business of Home profile",
+        "url": "https://businessofhome.com/articles/csc-generation-is-a-billion-dollar-home-brand-why-haven-t-you-heard-of-it",
+        "type": "news"
+      }
+    ],
+    "note": "Buys distressed retailers (Sur La Table, Backcountry); 13 brands, $1B+ revenue."
+  }
+]

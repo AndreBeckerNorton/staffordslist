@@ -1,0 +1,851 @@
+[
+  {
+    "slug": "evergreen-pine-raiz",
+    "name": "Evergreen / Pine / Raiz",
+    "aka": [
+      "Evergreen Services Group",
+      "Pine Services Group",
+      "Raiz"
+    ],
+    "classification": "watchlist",
+    "editorialRank": 22,
+    "descriptor": "A 100+-acquisition services holdco whose ERP arm incubated Raiz, an AI-native implementation firm.",
+    "summary": "Evergreen Services Group is a San Francisco permanent-hold holding company — Alpine Investors' IT-services platform, with 100+ acquisitions since 2018 and roughly $600M+ revenue. Its ERP-focused vertical holdco, Pine Services Group, incubated Raiz in 2025: an AI-native ERP implementation firm built around the Rillet platform. The rollup is unambiguously real; what needs verification is whether AI is entering the delivery loop portfolio-wide or remains one incubated firm.",
+    "website": "https://www.evergreensg.com/",
+    "hq": "San Francisco, CA, US",
+    "founded": 2017,
+    "geography": "United States",
+    "vertical": "ERP & IT services",
+    "parent": null,
+    "founders": [
+      {
+        "name": "Jeff Totten",
+        "role": "Founder & CEO, Evergreen Services Group"
+      },
+      {
+        "name": "Payton Mills",
+        "role": "CEO, Raiz"
+      }
+    ],
+    "investors": [
+      "Alpine Investors"
+    ],
+    "scores": {
+      "operatingControl": 2,
+      "proprietaryContext": 2,
+      "actuatorControl": 2,
+      "liability": 2,
+      "productionAI": 1,
+      "maCompounding": 2
+    },
+    "scoreNotes": {
+      "productionAI": "Raiz is one AI-native firm inside a very large traditional portfolio — deployment breadth is the open question.",
+      "maCompounding": "100+ acquisitions — the deepest M&A base in this directory."
+    },
+    "confidence": "high",
+    "lastVerified": "2026-07-15",
+    "loop": {
+      "sensors": "Service delivery across hundreds of MSP and ERP engagements.",
+      "context": "Two decades' worth of acquired operational knowledge in IT services.",
+      "intelligence": "Raiz: AI-native ERP implementation dedicated to Rillet; portfolio-wide AI capability unverified.",
+      "actuators": "Thousands of employed engineers and consultants across operating companies.",
+      "feedback": "Engagement outcomes and retention across the portfolio.",
+      "outcome": "Delivered IT and ERP services under contract — the liability is owned."
+    },
+    "acquisitions": [
+      {
+        "target": "100+ services businesses since 2018 (Evergreen)",
+        "date": "2018",
+        "status": "reported",
+        "note": "Aggregate; targets span MSPs and software/services firms."
+      },
+      {
+        "target": "Western Computer, NexTec Group, Alta Vista Technology, Practical Software Solutions, Stratus Consulting Group (via Pine)",
+        "date": "",
+        "status": "closed",
+        "note": "ERP services firms; individual dates not publicly stated."
+      }
+    ],
+    "aiDeployment": {
+      "systems": [
+        "Raiz (AI-native, Rillet-dedicated ERP implementation firm, incubated 2025, announced April 2026)"
+      ],
+      "status": "One incubated firm; portfolio-wide deployment unverified",
+      "evidence": "PRWeb incubation announcement; company sites."
+    },
+    "editorial": {
+      "qualifies": "Watch the score: this record outranks most of the core list on structure, because the rollup itself is proven at a scale nobody else here approaches. It sits on the watchlist for one reason — the cybernetic element, AI inside core delivery, is so far a single incubation rather than the operating model.",
+      "caveats": "Evergreen predates the AI thesis entirely; retrofitting a 100-company portfolio is a different problem from building AI-native from deal one. A classification change here would be significant news for the category.",
+      "openQuestions": [
+        "Is Raiz a template Evergreen intends to replicate across verticals, or an experiment?",
+        "Is AI entering delivery at existing portfolio companies?"
+      ]
+    },
+    "sources": [
+      {
+        "label": "evergreensg.com",
+        "url": "https://www.evergreensg.com/",
+        "type": "company"
+      },
+      {
+        "label": "pineservicesgroup.com",
+        "url": "https://pineservicesgroup.com/",
+        "type": "company"
+      },
+      {
+        "label": "Raiz incubation announcement (PRWeb)",
+        "url": "https://www.prweb.com/releases/evergreens-pine-services-group-sparks-ai-innovation-with-incubation-of-raiz-302738963.html",
+        "type": "press"
+      },
+      {
+        "label": "Alpine Investors on Evergreen",
+        "url": "https://alpineinvestors.com/story/evergreen-business-legacy/",
+        "type": "press"
+      }
+    ],
+    "note": "100+ acquisitions since 2018; Raiz is its one AI-native incubation so far."
+  },
+  {
+    "slug": "sequence-holdings",
+    "name": "Sequence Holdings",
+    "classification": "watchlist",
+    "editorialRank": 23,
+    "descriptor": "Permanent holdco embedding its own engineers in real-economy businesses; first deal a minority bank stake.",
+    "summary": "Sequence Holdings, founded in 2025 by ex-Lone Pine private-investments head Michael J. Lee, is a New York permanent holding company that takes meaningful stakes in established real-economy businesses and embeds engineering teams (ex-Palantir, Scale AI, Apple) to rewire their operations. Its first announced deal — March 2026 — is a minority investment and strategic partnership with BankSouth, a $1.6B-asset Georgia community bank, not an acquisition.",
+    "website": "https://seqholdings.com/",
+    "hq": "New York, NY, US",
+    "founded": 2025,
+    "geography": "United States",
+    "vertical": "Financial services",
+    "parent": null,
+    "founders": [
+      {
+        "name": "Michael J. Lee",
+        "role": "Co-founder & CEO (ex-Lone Pine, Apollo, Goldman Sachs)"
+      },
+      {
+        "name": "Alexander Rubin",
+        "role": "Co-founder"
+      }
+    ],
+    "investors": [
+      "Conviction",
+      "8VC",
+      "Lux Capital (Series A lead)",
+      "Definition",
+      "Avenir",
+      "Chris Ré"
+    ],
+    "scores": {
+      "operatingControl": 1,
+      "proprietaryContext": 1,
+      "actuatorControl": 1,
+      "liability": 0,
+      "productionAI": 1,
+      "maCompounding": 1
+    },
+    "scoreNotes": {
+      "operatingControl": "The BankSouth position is a minority stake with a board seat — influence, not control.",
+      "liability": "The bank's obligations remain the bank's; Sequence's exposure is financial."
+    },
+    "confidence": "high",
+    "lastVerified": "2026-07-15",
+    "loop": {
+      "sensors": "Partner-business operational data, accessed via embedded engineering teams.",
+      "context": "Whatever partners share — access negotiated, not owned.",
+      "intelligence": "Proprietary internal platform; embedded teams building AI tools inside partners.",
+      "actuators": "Indirect: tools its engineers build for partner staff to use.",
+      "feedback": "Partner performance improvements.",
+      "outcome": "Remains with the partner businesses."
+    },
+    "acquisitions": [
+      {
+        "target": "BankSouth ($1.6B-asset Georgia community bank)",
+        "date": "2026-03",
+        "status": "announced",
+        "note": "Minority investment plus strategic partnership and board seat — explicitly not a full acquisition."
+      }
+    ],
+    "aiDeployment": {
+      "systems": [
+        "Unnamed internal platform and embedded engineering builds"
+      ],
+      "status": "Early; inside one partner",
+      "evidence": "BankSouth's own announcement; 8VC and Latham & Watkins pages."
+    },
+    "editorial": {
+      "qualifies": "The engineering-led permanent-capital design is squarely in-thesis, and regulated banking is a bold first substrate.",
+      "caveats": "A minority stake fails the ownership test by definition. Whether Sequence converts influence into control — or prefers a portfolio of minority positions — determines if it ever leaves the watchlist.",
+      "openQuestions": [
+        "Will future deals be control transactions?",
+        "What have the embedded teams shipped inside BankSouth?"
+      ]
+    },
+    "sources": [
+      {
+        "label": "seqholdings.com",
+        "url": "https://seqholdings.com/",
+        "type": "company"
+      },
+      {
+        "label": "BankSouth partnership announcement",
+        "url": "https://banksouth.com/blog/banksouth-sequence-holdings-partnership/",
+        "type": "press"
+      },
+      {
+        "label": "8VC portfolio page",
+        "url": "https://www.8vc.com/companies/sequence-holdings",
+        "type": "press"
+      },
+      {
+        "label": "Latham & Watkins deal note",
+        "url": "https://www.lw.com/en/news/latham-advises-sequence-holdings-in-financings-and-strategic-partnership-with-banksouth",
+        "type": "press"
+      }
+    ],
+    "note": "First deal is a minority stake in BankSouth; embeds its own engineers."
+  },
+  {
+    "slug": "onfolio",
+    "name": "Onfolio",
+    "aka": [
+      "Onfolio Holdings",
+      "NASDAQ: ONFO"
+    ],
+    "classification": "watchlist",
+    "editorialRank": 24,
+    "descriptor": "NASDAQ-listed holdco of online businesses, repositioning around an 'AI-native operating model.'",
+    "summary": "Onfolio Holdings is a small NASDAQ-listed holding company (FY2025 revenue $10.7M) that owns and operates online businesses — digital marketing agencies, online education, e-commerce — with 12+ completed acquisitions, several majority- rather than wholly-owned. Since 2025 it has repositioned around AI, targeting acquisitions 'undervalued relative to their potential under an AI-native operating model,' backed by a $100M equity facility secured in April 2026.",
+    "website": "https://onfolio.com/",
+    "hq": "Wilmington, DE, US",
+    "founded": 2019,
+    "geography": "United States",
+    "vertical": "Digital businesses",
+    "parent": null,
+    "founders": [
+      {
+        "name": "Dominic Wells",
+        "role": "Founder & CEO"
+      }
+    ],
+    "investors": [
+      "Publicly traded (IPO Aug 2022)",
+      "$100M equity facility (Apr 2026)"
+    ],
+    "scores": {
+      "operatingControl": 2,
+      "proprietaryContext": 1,
+      "actuatorControl": 2,
+      "liability": 1,
+      "productionAI": 1,
+      "maCompounding": 2
+    },
+    "scoreNotes": {
+      "operatingControl": "Owns and operates its businesses, though several via majority stakes (53–88%).",
+      "productionAI": "AI use is described broadly across the portfolio; no named systems or deployment evidence in a consequential delivery loop."
+    },
+    "confidence": "high",
+    "lastVerified": "2026-07-15",
+    "loop": {
+      "sensors": "Campaign, content, and commerce data across portfolio businesses.",
+      "context": "Niche-level marketing and audience knowledge per business.",
+      "intelligence": "Unnamed internal AI tooling; portfolio-level claims.",
+      "actuators": "Owned agency teams and platforms executing client and consumer work.",
+      "feedback": "Client results and portfolio P&L (public filings).",
+      "outcome": "Agency deliverables and e-commerce fulfillment at the operating-business level."
+    },
+    "acquisitions": [
+      {
+        "target": "Proofread Anywhere (online education, ~$4.5M)",
+        "date": "2022-10",
+        "status": "closed"
+      },
+      {
+        "target": "Contentellect (SEO content agency)",
+        "date": "2023",
+        "status": "closed"
+      },
+      {
+        "target": "DDS Rank (dental SEO; 66% stake)",
+        "date": "2023",
+        "status": "closed"
+      },
+      {
+        "target": "Eastern Standard (digital agency; 53% stake)",
+        "date": "2023",
+        "status": "closed"
+      },
+      {
+        "target": "RevenueZen (B2B SEO; 88% stake)",
+        "date": "2024-01",
+        "status": "closed"
+      }
+    ],
+    "aiDeployment": {
+      "systems": [],
+      "status": "Described broadly; no named systems",
+      "evidence": "GlobeNewswire releases; SEC filings for financials."
+    },
+    "editorial": {
+      "qualifies": "A rare public-market data point: real ownership, real (small) acquisitions, SEC-filed financials — and an explicit AI-era repositioning with fresh acquisition capital.",
+      "caveats": "The AI-native framing is recent and the workflows in question may be horizontal portfolio automation rather than a consequential service-delivery loop. A crypto treasury on the balance sheet further muddies the pure-rollup story. Watchlist until the AI claims become inspectable.",
+      "openQuestions": [
+        "What changed operationally under the 'AI-native operating model'?",
+        "Do the $5–10M EBITDA targets materialize with the new facility?"
+      ]
+    },
+    "sources": [
+      {
+        "label": "onfolio.com",
+        "url": "https://onfolio.com/",
+        "type": "company"
+      },
+      {
+        "label": "$100M equity facility (GlobeNewswire)",
+        "url": "https://www.globenewswire.com/news-release/2026/04/16/3275339/0/en/Onfolio-Holdings-Inc-Secures-100-Million-Equity-Facility-to-Accelerate-Acquisition-Strategy.html",
+        "type": "press"
+      },
+      {
+        "label": "AI acquisition strategy (GlobeNewswire)",
+        "url": "https://www.globenewswire.com/news-release/2026/05/14/3294933/0/en/Onfolio-to-Target-5-10-Million-in-EBITDA-Acquisitions-as-AI-Creates-New-Buying-Opportunities.html",
+        "type": "press"
+      },
+      {
+        "label": "SEC S-1",
+        "url": "https://www.sec.gov/Archives/edgar/data/1825452/000165495425014068/onfo_s1.htm",
+        "type": "filing"
+      }
+    ],
+    "note": "NASDAQ-listed owner of online businesses; AI-native positioning is recent."
+  },
+  {
+    "slug": "eagle",
+    "name": "Eagle",
+    "classification": "watchlist",
+    "editorialRank": 25,
+    "descriptor": "Lightspeed-backed thesis: acquire infrastructure-design firms, automate engineering with proprietary AI.",
+    "summary": "Eagle, founded in 2025 in New York and seed-funded by Lightspeed, intends to acquire civil, structural, and MEP infrastructure-design firms and embed proprietary AI — design automation, knowledge search over past projects, automated QA that flags code violations — to build an AI-native engineering design firm. As of July 2026, no completed acquisitions have been publicly named.",
+    "website": "https://www.eagleeng.com/",
+    "hq": "New York, NY, US",
+    "founded": 2025,
+    "geography": "United States",
+    "vertical": "Engineering services",
+    "subverticals": [
+      "Infrastructure design"
+    ],
+    "parent": null,
+    "founders": [
+      {
+        "name": "Mayank Mardia",
+        "role": "Co-founder & CEO"
+      },
+      {
+        "name": "Thomas Shouler, P.E.",
+        "role": "Co-founder & CTO (ex-Arup, Palantir)"
+      },
+      {
+        "name": "Sohum Daftary",
+        "role": "Co-founder & President"
+      }
+    ],
+    "investors": [
+      "Lightspeed Venture Partners (seed, amount undisclosed)"
+    ],
+    "scores": {
+      "operatingControl": 0,
+      "proprietaryContext": 0,
+      "actuatorControl": 0,
+      "liability": 0,
+      "productionAI": 0,
+      "maCompounding": 1
+    },
+    "scoreNotes": {
+      "maCompounding": "A funded, articulated acquisition thesis — nothing closed publicly yet. The near-empty scorecard is what a thesis looks like before evidence; it will be re-scored on the first closed deal."
+    },
+    "confidence": "medium",
+    "lastVerified": "2026-07-15",
+    "loop": {
+      "intelligence": "Internal tooling in development: design automation for calculations and line work, knowledge search, automated code-compliance QA.",
+      "outcome": "Prospective: stamped engineering deliverables, once firms are owned."
+    },
+    "acquisitions": [],
+    "aiDeployment": {
+      "systems": [
+        "Internal design-automation, knowledge-infrastructure, and QA tooling (unnamed)"
+      ],
+      "status": "In development; no owned operations yet",
+      "evidence": "Company site; Lightspeed portfolio page."
+    },
+    "editorial": {
+      "qualifies": "Stamped engineering work is regulated, liability-bearing, and context-dense — if the acquisitions come, the structure is exactly right, and the founding team mixes AEC and AI credibly.",
+      "caveats": "Everything is prospective. The company states ~85% of engineering work is theoretically automatable; that is a thesis, not a result.",
+      "openQuestions": [
+        "First closed acquisition — when and what?",
+        "How will professional-engineer liability interact with AI-produced design work?"
+      ]
+    },
+    "sources": [
+      {
+        "label": "eagleeng.com",
+        "url": "https://www.eagleeng.com/",
+        "type": "company"
+      },
+      {
+        "label": "Lightspeed portfolio page",
+        "url": "https://lsvp.com/company/eagle/",
+        "type": "press"
+      },
+      {
+        "label": "Hacker News discussion",
+        "url": "https://news.ycombinator.com/item?id=48002437",
+        "type": "social"
+      }
+    ],
+    "note": "Funded thesis to buy infrastructure-design firms; no acquisitions named yet."
+  },
+  {
+    "slug": "dragonfly",
+    "name": "Dragonfly",
+    "classification": "watchlist",
+    "editorialRank": 26,
+    "descriptor": "'Australia's first AI-native holdco': acquiring people-intensive ANZ service businesses onto a shared platform.",
+    "summary": "Dragonfly, based in Sydney and led by Ben Plummer (who scaled Invisible Technologies) and ex-private-equity principal Misha Saul, plans to acquire people-intensive service businesses across Australia and New Zealand and re-architect them on a shared platform it describes as an AI-native operating system — capture, structure, execute, compound. No acquisitions have been publicly named yet.",
+    "website": "https://dragonfly.com.au/",
+    "hq": "Sydney, Australia",
+    "founded": null,
+    "geography": "Australia & New Zealand",
+    "vertical": "Business services (multi)",
+    "parent": null,
+    "founders": [
+      {
+        "name": "Ben Plummer",
+        "role": "Co-founder & CEO (ex-Invisible Technologies)"
+      },
+      {
+        "name": "Misha Saul",
+        "role": "Co-founder (ex-Allegro Funds)"
+      }
+    ],
+    "investors": [
+      "Side Stage Ventures",
+      "Marbruck",
+      "operator angels"
+    ],
+    "scores": {
+      "operatingControl": 0,
+      "proprietaryContext": 0,
+      "actuatorControl": 0,
+      "liability": 0,
+      "productionAI": 0,
+      "maCompounding": 1
+    },
+    "scoreNotes": {
+      "maCompounding": "Articulated, funded thesis; no publicly named transactions as of July 2026."
+    },
+    "confidence": "medium",
+    "lastVerified": "2026-07-15",
+    "loop": {
+      "intelligence": "Described platform: knowledge capture, AI agents, operator workflows.",
+      "outcome": "Prospective, pending first acquisitions."
+    },
+    "acquisitions": [],
+    "aiDeployment": {
+      "systems": [
+        "Unnamed 'AI-Native Operating System'"
+      ],
+      "status": "Platform described; no verified deployment in owned operations",
+      "evidence": "Company site and LinkedIn."
+    },
+    "editorial": {
+      "qualifies": "A geographically distinct test of the thesis with an operations-scaling pedigree behind it.",
+      "caveats": "Transaction evidence is absent so far; founding date and funding are undisclosed. The name is heavily collided (the crypto VC among others) — verify you're reading about the right Dragonfly.",
+      "openQuestions": [
+        "First closed acquisition — when and in which vertical?",
+        "What does the operating system do in a live business?"
+      ]
+    },
+    "sources": [
+      {
+        "label": "dragonfly.com.au",
+        "url": "https://dragonfly.com.au/",
+        "type": "company"
+      },
+      {
+        "label": "Careers page (model description)",
+        "url": "https://dragonfly.com.au/join-us",
+        "type": "company"
+      },
+      {
+        "label": "LinkedIn",
+        "url": "https://au.linkedin.com/company/dragonfly-au",
+        "type": "social"
+      }
+    ],
+    "note": "Sydney thesis for ANZ service businesses; no deals announced yet."
+  },
+  {
+    "slug": "vivere",
+    "name": "Vivere",
+    "aka": [
+      "Vivere Partners"
+    ],
+    "classification": "watchlist",
+    "editorialRank": 27,
+    "descriptor": "Specialty-insurance MGA with AI-driven underwriting — operator-shaped, but no rollup evidence.",
+    "summary": "Vivere Partners is a specialty insurance MGA writing management liability and specialty property programs in the US excess-and-surplus market, with Fawkes, a proprietary platform automating routine underwriting while humans handle complex decisions. It raised a $7.5M Series A in April 2025 from General Catalyst, Pathlight, and Greenlight Re. We found no public evidence that it acquires businesses.",
+    "website": "https://www.viverepartners.com/",
+    "hq": "Laguna Beach, CA, US",
+    "founded": 2025,
+    "geography": "United States",
+    "vertical": "Insurance",
+    "subverticals": [
+      "Specialty underwriting (MGA)"
+    ],
+    "parent": null,
+    "founders": [
+      {
+        "name": "Chris McKechnie",
+        "role": "Co-founder & CEO"
+      },
+      {
+        "name": "Sachith Gullapalli",
+        "role": "Partner & CTO"
+      }
+    ],
+    "investors": [
+      "General Catalyst",
+      "Pathlight Ventures",
+      "Greenlight Re"
+    ],
+    "scores": {
+      "operatingControl": 2,
+      "proprietaryContext": 1,
+      "actuatorControl": 1,
+      "liability": 1,
+      "productionAI": 1,
+      "maCompounding": 0
+    },
+    "scoreNotes": {
+      "liability": "An MGA underwrites on carrier capacity — it shapes the risk decision but the policy obligation sits with carriers.",
+      "maCompounding": "No acquisition activity found; the brief's suggestion that it acquires businesses is unverified."
+    },
+    "confidence": "high",
+    "lastVerified": "2026-07-15",
+    "loop": {
+      "sensors": "Submission flow, underwriting data, and program performance.",
+      "context": "Program-level underwriting experience accumulating in Fawkes.",
+      "intelligence": "Fawkes: AI-driven underwriting automation for routine decisions.",
+      "actuators": "Binding authority within delegated limits — a real but bounded actuator.",
+      "feedback": "Loss ratios — insurance grades its own decisions ruthlessly.",
+      "outcome": "Underwriting decisions; policy obligations remain with capacity partners."
+    },
+    "acquisitions": [],
+    "aiDeployment": {
+      "systems": [
+        "Fawkes (underwriting platform)"
+      ],
+      "status": "In production per company",
+      "evidence": "Insurance Journal coverage; Series A release."
+    },
+    "editorial": {
+      "qualifies": "AI-in-the-loop underwriting with binding authority is a genuine, measurable cybernetic mechanism — loss ratios will eventually tell the truth.",
+      "caveats": "It is not a rollup on any public evidence, and an MGA doesn't own the full insurance outcome. Listed because the thesis-adjacent claim exists; classified strictly on what's verifiable.",
+      "openQuestions": [
+        "Does Vivere intend to acquire agencies, books, or carriers at all?",
+        "How do its loss ratios compare to market?"
+      ]
+    },
+    "sources": [
+      {
+        "label": "viverepartners.com",
+        "url": "https://www.viverepartners.com/home",
+        "type": "company"
+      },
+      {
+        "label": "Insurance Journal on the launch",
+        "url": "https://www.insurancejournal.com/news/west/2025/04/03/818135.htm",
+        "type": "news"
+      },
+      {
+        "label": "Series A release (Business Wire)",
+        "url": "https://www.businesswire.com/news/home/20250402525655/en/Vivere-Partners-Raises-$7.5M-Series-A-to-Launch-Transformative-Specialty-Insurance-Platform",
+        "type": "press"
+      }
+    ],
+    "note": "Specialty-insurance MGA with AI underwriting; no acquisition evidence found."
+  },
+  {
+    "slug": "cortex-ventures",
+    "name": "Cortex Ventures",
+    "classification": "watchlist",
+    "editorialRank": 28,
+    "descriptor": "HBS-founded thesis: majority stakes in engineering-services firms, AI to capture engineering judgment.",
+    "summary": "Cortex Ventures, founded at Harvard Business School, plans to take majority stakes in engineering (ER&D) services firms serving physical-world domains and deploy proprietary AI to capture engineering judgment and automate design workflows — reportedly buying at 6–8x EBITDA and lifting margins with AI. It has pre-seed backing from Calibrate and Tectonic; no acquisitions have been announced.",
+    "website": "https://cortex-ventures.com/",
+    "hq": null,
+    "founded": null,
+    "geography": "United States",
+    "vertical": "Engineering services",
+    "parent": null,
+    "founders": [
+      {
+        "name": "Vidhan Bhaiya",
+        "role": "Co-founder"
+      },
+      {
+        "name": "Eashaan Gunapati",
+        "role": "Co-founder"
+      }
+    ],
+    "investors": [
+      "Calibrate Ventures",
+      "Tectonic Ventures",
+      "operator angels"
+    ],
+    "scores": {
+      "operatingControl": 0,
+      "proprietaryContext": 0,
+      "actuatorControl": 0,
+      "liability": 0,
+      "productionAI": 0,
+      "maCompounding": 1
+    },
+    "scoreNotes": {
+      "maCompounding": "Thesis and pre-seed only; will re-score on the first confirmed operating acquisition."
+    },
+    "confidence": "low",
+    "lastVerified": "2026-07-15",
+    "loop": {
+      "intelligence": "Described: agents for engineering knowledge capture and workflow automation.",
+      "outcome": "Prospective, pending owned operations."
+    },
+    "acquisitions": [],
+    "aiDeployment": {
+      "systems": [
+        "Unnamed engineering AI agents/platform"
+      ],
+      "status": "Pre-acquisition",
+      "evidence": "Company site; Forbes and HBS coverage."
+    },
+    "editorial": {
+      "qualifies": "The arbitrage arithmetic — services multiples in, software multiples out, AI as the spread — is stated more explicitly here than almost anywhere else in the cohort.",
+      "caveats": "Formation-stage: no HQ, founding date, or transactions published. The 'physical-world AI' framing in our brief is a paraphrase, not the company's own language.",
+      "openQuestions": [
+        "First acquisition — when, and in which engineering discipline?",
+        "Exit-oriented ('exit at tech multiples') or permanent hold?"
+      ]
+    },
+    "sources": [
+      {
+        "label": "cortex-ventures.com",
+        "url": "https://cortex-ventures.com/",
+        "type": "company"
+      },
+      {
+        "label": "Forbes on the HBS founders",
+        "url": "https://www.forbes.com/sites/johnwerner/2026/06/16/ai-and-your-hvac-guy-hbs-founders-reveal-inside-business-strategies/",
+        "type": "news"
+      },
+      {
+        "label": "HBS Demo Day release",
+        "url": "https://www.hbs.edu/news/releases/rock-center-demo-day-2026",
+        "type": "press"
+      }
+    ],
+    "note": "Pre-seed thesis for majority stakes in engineering firms; none announced."
+  },
+  {
+    "slug": "infinity-constellation",
+    "name": "Infinity Constellation",
+    "classification": "watchlist",
+    "editorialRank": 29,
+    "descriptor": "'Built, not bought': a studio spinning up AI-native service firms on shared infrastructure.",
+    "summary": "Infinity Constellation, spun out of Invisible Technologies in 2025, builds AI-native professional-services companies from scratch — eight so far, spanning design, finance, executive assistance, hiring, and compliance — on shared operating infrastructure. Its own tagline is 'The Future of the Firm: Built, Not Bought': it makes no acquisitions by design.",
+    "website": "https://www.infinityconstellation.com/",
+    "hq": "New York, NY, US",
+    "founded": 2025,
+    "geography": "United States",
+    "vertical": "Business services (multi)",
+    "subverticals": [
+      "Venture studio"
+    ],
+    "parent": null,
+    "founders": [
+      {
+        "name": "Brennan Pothetes",
+        "role": "Co-founder & CEO"
+      },
+      {
+        "name": "Francis Pedraza",
+        "role": "Co-founder & Executive Chairman (founder, Invisible Technologies)"
+      }
+    ],
+    "investors": [
+      "Freestyle Capital",
+      "Backed VC",
+      "Deepwater",
+      "BY Venture Partners",
+      "Invisible Technologies"
+    ],
+    "scores": {
+      "operatingControl": 2,
+      "proprietaryContext": 1,
+      "actuatorControl": 1,
+      "liability": 1,
+      "productionAI": 1,
+      "maCompounding": 0
+    },
+    "scoreNotes": {
+      "maCompounding": "Zero by design — 'built, not bought.' It is on this list as a boundary case, not as a rollup."
+    },
+    "confidence": "high",
+    "lastVerified": "2026-07-15",
+    "loop": {
+      "sensors": "Client workflows within its built service companies.",
+      "context": "Young: context accumulates as the companies deliver.",
+      "intelligence": "Shared AI and operations infrastructure across the portfolio.",
+      "actuators": "The service companies' own delivery teams.",
+      "feedback": "Client outcomes and portfolio revenue (~$7M combined at launch).",
+      "outcome": "Professional-services deliverables at each portfolio company."
+    },
+    "acquisitions": [],
+    "aiDeployment": {
+      "systems": [
+        "Shared infrastructure across Radiance, Unlimited, Everest, Zero, Supernal, Labrynth, Algebra, Paradox Machines"
+      ],
+      "status": "In production at small scale",
+      "evidence": "Launch coverage; founder interviews."
+    },
+    "editorial": {
+      "qualifies": "A deliberate control case for the whole directory: same destination — AI-native firms owning their loops — with the acquisition step deleted. Whether building beats buying context is the live experiment.",
+      "caveats": "Not a rollup and says so itself. Listed to keep the category boundary honest; if its companies scale, the right label is a constellation of cybernetic operators.",
+      "openQuestions": [
+        "Can built-from-scratch firms accumulate the context that acquisitions buy on day one?",
+        "Do any portfolio companies reach meaningful scale?"
+      ]
+    },
+    "sources": [
+      {
+        "label": "infinityconstellation.com",
+        "url": "https://www.infinityconstellation.com/",
+        "type": "company"
+      },
+      {
+        "label": "Upstarts on the launch",
+        "url": "https://www.upstartsmedia.com/p/infinity-new-holdco-ai-services",
+        "type": "news"
+      },
+      {
+        "label": "Founder interview (Pulse2)",
+        "url": "https://pulse2.com/infinity-constellation-profile-brennan-pothetes-interview/",
+        "type": "interview"
+      }
+    ],
+    "note": "Builds AI-native service firms from scratch; buys nothing by design."
+  },
+  {
+    "slug": "habitat",
+    "name": "Habitat",
+    "classification": "watchlist",
+    "editorialRank": 30,
+    "descriptor": "Self-described long-term acquirer of tech businesses; almost nothing publicly verifiable.",
+    "summary": "Habitat presents itself as a holding company that acquires and grows tech businesses for the long term, reportedly backed by General Catalyst. That sentence is nearly the entire public record: the site renders little beyond the name, and we could not verify founders, headquarters, funding, or any acquisition.",
+    "website": "https://www.habitat.inc/",
+    "hq": null,
+    "founded": null,
+    "geography": "Unknown",
+    "vertical": "Digital businesses",
+    "parent": null,
+    "founders": [],
+    "investors": [
+      "General Catalyst (per the site's own indexed description; not independently confirmed)"
+    ],
+    "scores": {
+      "operatingControl": 0,
+      "proprietaryContext": 0,
+      "actuatorControl": 0,
+      "liability": 0,
+      "productionAI": 0,
+      "maCompounding": 1
+    },
+    "scoreNotes": {
+      "maCompounding": "An articulated acquirer identity, and nothing else verifiable."
+    },
+    "confidence": "low",
+    "lastVerified": "2026-07-15",
+    "loop": {},
+    "acquisitions": [],
+    "aiDeployment": {
+      "systems": [],
+      "status": "Unknown",
+      "evidence": "None public."
+    },
+    "editorial": {
+      "qualifies": "Included because the self-description matches the category and the reported backer is the category's most active investor.",
+      "caveats": "Everything here should be treated as unverified beyond the domain's existence. Note the name-collision hazard: The Habitat Company (Chicago real estate), Habitat the UK furniture brand, and others are unrelated.",
+      "openQuestions": [
+        "Who runs Habitat, and what has it bought?",
+        "Is the General Catalyst backing real and current?"
+      ]
+    },
+    "sources": [
+      {
+        "label": "habitat.inc",
+        "url": "https://www.habitat.inc/",
+        "type": "company"
+      },
+      {
+        "label": "Crunchbase stub",
+        "url": "https://www.crunchbase.com/organization/habitat-6e24",
+        "type": "aggregator"
+      }
+    ],
+    "note": "Self-described long-term acquirer; founders, funding, and deals unverified."
+  },
+  {
+    "slug": "talos",
+    "name": "Talos",
+    "classification": "watchlist",
+    "editorialRank": 31,
+    "descriptor": "Reported formation-stage AI-native holdco for European service businesses; no public footprint found.",
+    "summary": "Talos was described to us as a formation-stage AI-native holding company targeting European service businesses. As of July 2026 we could not verify any public footprint — no website, filings, or coverage attributable to this entity. The record is retained as a stub pending evidence, and every unrelated company sharing the name (the crypto-infrastructure firm talos.com, Cisco Talos, and others) should not be confused with it.",
+    "website": null,
+    "hq": null,
+    "founded": null,
+    "geography": "Europe",
+    "vertical": "Business services (multi)",
+    "parent": null,
+    "founders": [],
+    "investors": [],
+    "scores": {
+      "operatingControl": 0,
+      "proprietaryContext": 0,
+      "actuatorControl": 0,
+      "liability": 0,
+      "productionAI": 0,
+      "maCompounding": 0
+    },
+    "scoreNotes": {
+      "maCompounding": "Not even the thesis is publicly documented — scored zero across the board until anything is verifiable."
+    },
+    "confidence": "low",
+    "lastVerified": "2026-07-15",
+    "loop": {},
+    "acquisitions": [],
+    "aiDeployment": {
+      "systems": [],
+      "status": "Unknown",
+      "evidence": "None found."
+    },
+    "editorial": {
+      "qualifies": "Retained as a stub: the entity was reported to us directly, and formation-stage holdcos routinely predate their web presence.",
+      "caveats": "Publish nothing about this company as fact. If you can identify it, the submission page is open.",
+      "openQuestions": [
+        "Does this entity exist under this name, and where?",
+        "Who founded it and with what backing?"
+      ]
+    },
+    "sources": [],
+    "note": "Reported formation-stage European holdco; no public footprint verified."
+  }
+]

@@ -1,0 +1,926 @@
+[
+  {
+    "slug": "multiplier-holdings",
+    "name": "Multiplier Holdings",
+    "classification": "early-core",
+    "editorialRank": 9,
+    "descriptor": "Ex-Stripe-led holdco acquiring boutique tax and accounting firms and fitting them with a common AI layer.",
+    "summary": "Multiplier Holdings, founded by former Stripe APAC business lead Noah Pepper, acquires boutique tax, accounting, and professional-services firms — Citrine International Tax, Expat Tax Professionals, Onside Accounting, and others across four countries — and equips them with an in-house library of AI and workflow components configured per firm. It launched publicly in June 2025 with $27.5M led by Lightspeed and Ribbit.",
+    "website": "https://www.multiplierholdings.com/",
+    "hq": "Singapore",
+    "founded": 2022,
+    "geography": "Global",
+    "vertical": "Accounting & tax",
+    "parent": null,
+    "founders": [
+      {
+        "name": "Noah Pepper",
+        "role": "Founder & CEO (former Stripe APAC business lead)"
+      }
+    ],
+    "investors": [
+      "Lightspeed Venture Partners (Series A lead)",
+      "Ribbit Capital (seed lead)",
+      "EDBI",
+      "SV Angel"
+    ],
+    "scores": {
+      "operatingControl": 2,
+      "proprietaryContext": 2,
+      "actuatorControl": 2,
+      "liability": 2,
+      "productionAI": 1,
+      "maCompounding": 2
+    },
+    "scoreNotes": {
+      "productionAI": "The 'AI layer' is described by the company; no third-party evidence of production depth yet — this is the dimension keeping the classification at early core despite a core-range score."
+    },
+    "confidence": "high",
+    "lastVerified": "2026-07-15",
+    "loop": {
+      "sensors": "Client books, filings, and correspondence across acquired firms in the US, UK, Hong Kong, and Australia/New Zealand.",
+      "context": "Cross-border tax knowledge — one of the most exception-dense corners of professional services.",
+      "intelligence": "An in-house library of AI and workflow components configured for each acquired firm.",
+      "actuators": "The firms' own accountants and preparers, plus platform workflow automation.",
+      "feedback": "Filing outcomes and per-firm capacity and margin changes.",
+      "outcome": "Completed, regulated tax and accounting deliverables owed to clients."
+    },
+    "acquisitions": [
+      {
+        "target": "Citrine International Tax (cross-border tax)",
+        "date": "2024",
+        "status": "closed"
+      },
+      {
+        "target": "Expat Tax Professionals",
+        "date": "",
+        "status": "closed",
+        "note": "Date not publicly disclosed."
+      },
+      {
+        "target": "Onside Accounting (UK)",
+        "date": "",
+        "status": "closed",
+        "note": "Date not publicly disclosed."
+      },
+      {
+        "target": "CYLL CPA (Hong Kong)",
+        "date": "",
+        "status": "closed",
+        "note": "Date not publicly disclosed."
+      },
+      {
+        "target": "Oxygen Advisors (Australia/NZ)",
+        "date": "",
+        "status": "closed",
+        "note": "Date not publicly disclosed."
+      }
+    ],
+    "aiDeployment": {
+      "systems": [
+        "Unnamed in-house AI and workflow layer"
+      ],
+      "status": "Deployed per firm; depth self-reported",
+      "evidence": "TechCrunch launch coverage; company portfolio pages."
+    },
+    "editorial": {
+      "qualifies": "Repeated verified acquisitions of regulated firms, real ownership, real deliverables. Structurally this is the model; the score lands in core range.",
+      "caveats": "We hold it at early core because evidence of AI inside core production — the thing that separates a cybernetic rollup from a well-run accounting consolidator — is so far entirely self-described. This is a classification we expect to revisit.",
+      "openQuestions": [
+        "What do the AI components do in production, and at what scale?",
+        "What are the ownership structures of the acquired firms?"
+      ]
+    },
+    "sources": [
+      {
+        "label": "multiplierholdings.com",
+        "url": "https://www.multiplierholdings.com/",
+        "type": "company"
+      },
+      {
+        "label": "TechCrunch launch coverage",
+        "url": "https://techcrunch.com/2025/06/18/multiplier-founded-by-ex-stripe-exec-nabs-27-5m-to-fuel-ai-powered-accounting-roll-ups/",
+        "type": "news"
+      },
+      {
+        "label": "Launch release (Business Wire)",
+        "url": "https://www.businesswire.com/news/home/20250618278113/en/Multiplier-Holdings-Launches-With-$27.5-Million-in-Funding-to-Accelerate-the-AI-Journey-for-Professional-Services-Firms",
+        "type": "press"
+      }
+    ],
+    "note": "Acquired boutique tax firms in four countries; AI depth still self-reported."
+  },
+  {
+    "slug": "titan-msp",
+    "name": "Titan MSP",
+    "aka": [
+      "Titan"
+    ],
+    "classification": "early-core",
+    "editorialRank": 10,
+    "descriptor": "General Catalyst-backed acquirer of established MSPs, integrating its 'augmented AI' platform into delivery.",
+    "summary": "Titan acquires established managed-IT-service providers and integrates its proprietary augmented-AI platform — agents for ticket troubleshooting, alert analysis, and failure prediction — into their operations. It announced a $74M round led by General Catalyst in August 2025 alongside its acquisition of RFA, a New York MSP serving 400+ financial-services clients.",
+    "website": "https://titanmsp.ai/",
+    "hq": "New York, NY, US",
+    "founded": null,
+    "geography": "United States",
+    "vertical": "Managed IT services",
+    "parent": null,
+    "founders": [
+      {
+        "name": "Saurin Patel",
+        "role": "Co-founder & CEO (ex-Snap, Twitter ML)"
+      },
+      {
+        "name": "David Heffernan",
+        "role": "Co-founder (ex-Hightouch, Scale AI)"
+      }
+    ],
+    "investors": [
+      "General Catalyst (led $74M round, Aug 2025)"
+    ],
+    "scores": {
+      "operatingControl": 2,
+      "proprietaryContext": 2,
+      "actuatorControl": 2,
+      "liability": 2,
+      "productionAI": 1,
+      "maCompounding": 1
+    },
+    "scoreNotes": {
+      "maCompounding": "RFA is closed and verified; StoredTech appears on the company site but the nature of that relationship is unverified.",
+      "productionAI": "Platform capabilities are described by the company and investors; independent deployment evidence is limited."
+    },
+    "confidence": "medium",
+    "lastVerified": "2026-07-15",
+    "loop": {
+      "sensors": "Monitoring and ticketing telemetry across managed client environments, including regulated financial-services clients.",
+      "context": "Environment-specific configuration and incident history — MSP dark matter.",
+      "intelligence": "Titan Augmented AI platform: ticket troubleshooting, alert analysis, failure prediction.",
+      "actuators": "MSP engineers with standing change authority over client systems.",
+      "feedback": "Resolution and uptime metrics across the client base.",
+      "outcome": "Managed IT environments with contractual service obligations."
+    },
+    "acquisitions": [
+      {
+        "target": "RFA (New York MSP, 400+ financial-services clients)",
+        "date": "2025-08",
+        "status": "closed"
+      },
+      {
+        "target": "StoredTech",
+        "date": "",
+        "status": "unknown",
+        "note": "Listed on Titan's site as a platform company; no acquisition announcement found."
+      }
+    ],
+    "aiDeployment": {
+      "systems": [
+        "Titan Augmented AI platform"
+      ],
+      "status": "Integrating into acquired operations",
+      "evidence": "Funding/acquisition release; Channel Futures coverage; General Catalyst investment note."
+    },
+    "editorial": {
+      "qualifies": "The structural fit is exact — MSPs hold actuator access and uptime liability, and Titan's founding team is ML-native. RFA is a substantial, verified first platform.",
+      "caveats": "One verified acquisition and limited public deployment evidence keep it early core. Basic facts like founding year are not disclosed.",
+      "openQuestions": [
+        "Is StoredTech acquired, partnered, or something else?",
+        "What does the platform autonomously resolve in production today?"
+      ]
+    },
+    "sources": [
+      {
+        "label": "titanmsp.ai",
+        "url": "https://titanmsp.ai/",
+        "type": "company"
+      },
+      {
+        "label": "$74M raise + RFA (PR Newswire)",
+        "url": "https://www.prnewswire.com/news-releases/titan-raises-74m-led-by-general-catalyst-to-transform-the-it-services-industry-with-its-augmented-ai-platform-302527468.html",
+        "type": "press"
+      },
+      {
+        "label": "Channel Futures coverage",
+        "url": "https://www.channelfutures.com/mergers-acquisitions/titan-gets-74-million-buys-msp-rfa",
+        "type": "news"
+      },
+      {
+        "label": "General Catalyst investment note",
+        "url": "https://www.generalcatalyst.com/stories/our-investment-in-titan",
+        "type": "press"
+      }
+    ],
+    "note": "Acquired New York MSP RFA; $74M round led by General Catalyst."
+  },
+  {
+    "slug": "arbio",
+    "name": "Arbio",
+    "aka": [
+      "Arbio Group"
+    ],
+    "classification": "early-core",
+    "editorialRank": 11,
+    "descriptor": "Berlin roll-up of European holiday-rental managers, operated on an AI-native pricing and guest-ops platform.",
+    "summary": "Arbio acquires holiday-rental and short-stay property management businesses across Europe — coverage cites 30 or more, the company says over 50 — and operates them on an AI-native platform handling revenue management, multilingual guest communication, and operations scheduling for roughly 2,000 apartments. Eurazeo led its $36M Series A in October 2025.",
+    "website": "https://www.arbio.com/",
+    "hq": "Berlin, Germany",
+    "founded": 2022,
+    "geography": "Europe",
+    "vertical": "Property management",
+    "subverticals": [
+      "Vacation rentals"
+    ],
+    "parent": null,
+    "founders": [
+      {
+        "name": "Constantin Schröder",
+        "role": "Co-founder & CEO"
+      },
+      {
+        "name": "Paul Bäumler",
+        "role": "Co-founder"
+      }
+    ],
+    "investors": [
+      "Eurazeo (Series A lead)",
+      "Open Ocean",
+      "Atlantic Labs"
+    ],
+    "scores": {
+      "operatingControl": 2,
+      "proprietaryContext": 2,
+      "actuatorControl": 2,
+      "liability": 2,
+      "productionAI": 1,
+      "maCompounding": 2
+    },
+    "scoreNotes": {
+      "maCompounding": "Dozens of acquisitions are consistently reported, but individual targets are not publicly named — unusual for a record with this much deal volume.",
+      "productionAI": "Pricing agents and automated guest communication are described in credible coverage; impact metrics are company-reported."
+    },
+    "confidence": "high",
+    "lastVerified": "2026-07-15",
+    "loop": {
+      "sensors": "Booking flows, guest messages, occupancy and pricing signals across ~2,000 units in ~20 locations.",
+      "context": "Property-level and market-level operating history in each acquired local business.",
+      "intelligence": "AI-native operating system: 24/7 revenue-management agents, multilingual guest communication, operations scheduling.",
+      "actuators": "Local operations teams, cleaning and maintenance scheduling, dynamic pricing controls.",
+      "feedback": "Occupancy, rate performance, guest ratings per unit.",
+      "outcome": "Delivered guest stays and landlord revenue — the operator owns the service outcome."
+    },
+    "acquisitions": [
+      {
+        "target": "30+ property-management businesses (targets not publicly named)",
+        "date": "2023",
+        "status": "reported",
+        "note": "Aggregate figure from investor and press coverage; the company claims over 50."
+      }
+    ],
+    "aiDeployment": {
+      "systems": [
+        "Unnamed AI-native operating system (pricing, guest communication, scheduling)"
+      ],
+      "status": "In production across the portfolio",
+      "evidence": "tech.eu, EU-Startups, and Dealroom coverage of the Series A."
+    },
+    "editorial": {
+      "qualifies": "High-frequency, low-stakes decisions (nightly pricing, guest messaging) are exactly where production AI compounds fastest, and Arbio owns the whole loop in a fragmented European market.",
+      "caveats": "No individually named targets means the M&A record rests on aggregate reporting. Short-stay management is also the least regulated, least liability-heavy vertical in the core cohort.",
+      "openQuestions": [
+        "Which businesses has it actually acquired, and on what terms?",
+        "How autonomous is pricing versus human-reviewed?"
+      ]
+    },
+    "sources": [
+      {
+        "label": "arbio.com",
+        "url": "https://www.arbio.com/",
+        "type": "company"
+      },
+      {
+        "label": "tech.eu on the Series A",
+        "url": "https://tech.eu/2025/10/14/arbio-raises-36m-series-a-to-redefine-property-management/",
+        "type": "news"
+      },
+      {
+        "label": "EU-Startups coverage",
+        "url": "https://www.eu-startups.com/2025/10/german-proptech-startup-arbio-raises-e31-million-to-build-europes-first-ai-native-platform-for-holiday-rentals/",
+        "type": "news"
+      },
+      {
+        "label": "Dealroom analysis",
+        "url": "https://app.dealroom.co/news/note/how-arbio-built-an-ai-enabled-rollup-machine-for-holiday-rentals",
+        "type": "aggregator"
+      }
+    ],
+    "note": "30+ European vacation-rental managers acquired; ~2,000 apartments."
+  },
+  {
+    "slug": "buena",
+    "name": "Buena",
+    "classification": "early-core",
+    "editorialRank": 12,
+    "descriptor": "Berlin acquirer of small German property managers, running 70,000+ units on its own software.",
+    "summary": "Buena acquires small German residential property managers — more than 20 reported since 2023 — and runs WEG and rental administration on its own AI-enabled software, managing over 70,000 units. GV and 20VC backed it with roughly $58M in July 2025.",
+    "website": "https://www.buena.com/",
+    "hq": "Berlin, Germany",
+    "founded": 2022,
+    "geography": "Germany",
+    "vertical": "Property management",
+    "subverticals": [
+      "Residential administration (WEG)"
+    ],
+    "parent": null,
+    "founders": [
+      {
+        "name": "Din Bisevac",
+        "role": "Co-founder & CEO"
+      },
+      {
+        "name": "Moritz von Hase",
+        "role": "Co-founder"
+      }
+    ],
+    "investors": [
+      "GV (Series A lead)",
+      "20VC",
+      "Stride",
+      "Capnamic"
+    ],
+    "scores": {
+      "operatingControl": 2,
+      "proprietaryContext": 2,
+      "actuatorControl": 2,
+      "liability": 2,
+      "productionAI": 1,
+      "maCompounding": 2
+    },
+    "scoreNotes": {
+      "liability": "German WEG administration is a formal, regulated fiduciary role — a real liability surface.",
+      "maCompounding": "20+ acquisitions reported since 2023; individual targets not publicly named."
+    },
+    "confidence": "medium",
+    "lastVerified": "2026-07-15",
+    "loop": {
+      "sensors": "Owner assemblies, service charges, maintenance requests, and building documentation across 70,000+ units.",
+      "context": "Building-level administrative history — famously paper-bound in the German market.",
+      "intelligence": "Proprietary AI-enabled property-management software.",
+      "actuators": "Employed administrators and contractor coordination through the platform.",
+      "feedback": "Response times, owner satisfaction, portfolio retention.",
+      "outcome": "Legally mandated property administration owed to owners' associations."
+    },
+    "acquisitions": [
+      {
+        "target": "20+ German property managers (targets not publicly named)",
+        "date": "2023",
+        "status": "reported",
+        "note": "Aggregate from Sifted, tech.eu, and EU-Startups coverage."
+      }
+    ],
+    "aiDeployment": {
+      "systems": [
+        "Proprietary AI-enabled property management software"
+      ],
+      "status": "In production; depth self-reported",
+      "evidence": "Sifted and tech.eu coverage of the raise and model."
+    },
+    "editorial": {
+      "qualifies": "German WEG administration is a fiduciary, regulation-heavy, deeply analog niche — high context density, real liability, fragmented sellers. Buena owns the operation, not just the software.",
+      "caveats": "Like Arbio, the M&A record is aggregate rather than named. Founding-year reporting varies between 2022 and 2023.",
+      "openQuestions": [
+        "Which managers has it acquired?",
+        "What does the software automate versus route to humans?"
+      ]
+    },
+    "sources": [
+      {
+        "label": "buena.com",
+        "url": "https://www.buena.com/",
+        "type": "company"
+      },
+      {
+        "label": "tech.eu on the $58M round",
+        "url": "https://tech.eu/2025/07/23/gv-and-20vc-back-buenas-vision-to-reinvent-property-management-through-ai-powered-rollups-with-58m-investment/",
+        "type": "news"
+      },
+      {
+        "label": "Sifted on the Series A",
+        "url": "https://sifted.eu/articles/buena-series-a",
+        "type": "news"
+      }
+    ],
+    "note": "20+ German property managers acquired; 70,000+ units on its own software."
+  },
+  {
+    "slug": "gyde",
+    "name": "Gyde",
+    "classification": "early-core",
+    "editorialRank": 13,
+    "descriptor": "AI-native health-insurance brokerage acquiring Medicare and benefits agencies onto its GydeOS platform.",
+    "summary": "Gyde acquires Medicare and employee-benefits insurance agencies — Avid Health, Benavest, Osborne Insurance Services, We Know Medicare — and runs them on GydeOS, its broker operating platform, with Gia, an AI assistant handling client outreach, scheduling, renewals, and cross-sell by SMS and voice. It launched in January 2026 with $60M led by Lightspeed.",
+    "website": "https://www.gydehealth.ai/",
+    "hq": "Austin, TX, US",
+    "founded": 2025,
+    "geography": "United States",
+    "vertical": "Insurance",
+    "subverticals": [
+      "Health insurance distribution",
+      "Medicare"
+    ],
+    "parent": null,
+    "founders": [
+      {
+        "name": "Will Johnson",
+        "role": "Co-founder & CEO (formerly Oscar Health)"
+      },
+      {
+        "name": "Sam Wiener",
+        "role": "Co-founder & COO"
+      }
+    ],
+    "investors": [
+      "Lightspeed ($60M launch financing lead)",
+      "Optum Ventures",
+      "Crystal Venture Partners"
+    ],
+    "scores": {
+      "operatingControl": 2,
+      "proprietaryContext": 2,
+      "actuatorControl": 2,
+      "liability": 1,
+      "productionAI": 1,
+      "maCompounding": 2
+    },
+    "scoreNotes": {
+      "operatingControl": "Acquisitions are structured as co-owned partnerships with agency leaders retaining operational roles.",
+      "liability": "A brokerage owes regulated distribution and servicing duties, but the insured outcome itself sits with carriers."
+    },
+    "confidence": "medium",
+    "lastVerified": "2026-07-15",
+    "loop": {
+      "sensors": "Client conversations, renewal calendars, plan data, and carrier communications across acquired agencies.",
+      "context": "Book-of-business knowledge: who is enrolled in what, when it renews, what they asked for last year.",
+      "intelligence": "GydeOS platform with AI co-pilot; Gia assistant for outreach, scheduling, renewals, cross-sell.",
+      "actuators": "Licensed agents plus Gia acting directly over SMS and voice.",
+      "feedback": "Renewal rates, enrollment outcomes, cross-sell conversion.",
+      "outcome": "Compliant enrollment and ongoing servicing of policyholders."
+    },
+    "acquisitions": [
+      {
+        "target": "Avid Health (Medicare agency, Palm Beach, FL)",
+        "date": "2026-04",
+        "status": "closed"
+      },
+      {
+        "target": "Benavest (national consumer health agency)",
+        "date": "2026-04",
+        "status": "closed"
+      },
+      {
+        "target": "Osborne Insurance Services",
+        "date": "",
+        "status": "closed",
+        "note": "Listed by the company; date not public."
+      },
+      {
+        "target": "We Know Medicare",
+        "date": "",
+        "status": "closed",
+        "note": "Listed by the company; date not public."
+      }
+    ],
+    "aiDeployment": {
+      "systems": [
+        "GydeOS",
+        "Gia (AI assistant: outreach, scheduling, renewals, cross-sell)"
+      ],
+      "status": "In production per company; young deployment",
+      "evidence": "Launch and Benavest acquisition releases (Business Wire)."
+    },
+    "editorial": {
+      "qualifies": "Medicare distribution is seasonal, communication-heavy, and compliance-bound — a natural fit for an AI actuator like Gia operating inside owned agencies. Four named acquisitions within months of launch is a fast, verifiable start.",
+      "caveats": "Months old: deployment depth and the co-ownership structures are the open questions. The brief's generic 'insurance brokerage' framing understates its health-insurance specificity.",
+      "openQuestions": [
+        "What are the ownership splits in the agency partnerships?",
+        "How much of the renewal cycle does Gia complete without an agent?"
+      ]
+    },
+    "sources": [
+      {
+        "label": "gydehealth.ai",
+        "url": "https://www.gydehealth.ai/",
+        "type": "company"
+      },
+      {
+        "label": "Launch with $60M (Business Wire)",
+        "url": "https://www.businesswire.com/news/home/20260127456094/en/Gyde-Launches-with-$60M-Financing-Led-by-Lightspeed",
+        "type": "press"
+      },
+      {
+        "label": "Benavest acquisition (Business Wire)",
+        "url": "https://www.businesswire.com/news/home/20260417468090/en/Gyde-Acquires-Benavest-to-Expand-AI-Powered-Brokerage-Platform-and-Accelerate-Consumer-Health-Insurance-Growth",
+        "type": "press"
+      }
+    ],
+    "note": "Four acquired Medicare and benefits agencies; Gia AI handles outreach and renewals."
+  },
+  {
+    "slug": "zero-rfi",
+    "name": "Zero RFI",
+    "classification": "early-core",
+    "editorialRank": 14,
+    "descriptor": "KP Reddy's construction platform: acquired owner's-rep firms running on the Foundation Zero AI layer.",
+    "summary": "Zero RFI, launched publicly in March 2026 by construction-tech veteran KP Reddy with a $13.8M General Catalyst-led seed, acquires owner's-representative and construction-management firms — Brookwood Group, BuildingWorks, KP Reddy Co — and runs them on Foundation Zero, its proprietary AI intelligence layer for construction and asset-management workflows.",
+    "website": "https://www.zero-rfi.com/",
+    "hq": "Atlanta / San Francisco, US",
+    "founded": 2026,
+    "geography": "United States",
+    "vertical": "Construction",
+    "subverticals": [
+      "Owner's representation",
+      "Construction management"
+    ],
+    "parent": null,
+    "founders": [
+      {
+        "name": "KP Reddy",
+        "role": "Founder & CEO"
+      }
+    ],
+    "investors": [
+      "General Catalyst (led $13.8M seed)"
+    ],
+    "scores": {
+      "operatingControl": 2,
+      "proprietaryContext": 1,
+      "actuatorControl": 2,
+      "liability": 2,
+      "productionAI": 1,
+      "maCompounding": 2
+    },
+    "scoreNotes": {
+      "proprietaryContext": "The acquired firms carry decades of project history, but the compounding data flywheel is just being switched on.",
+      "liability": "Owner's representation is a professional-responsibility role in consequential capital projects."
+    },
+    "confidence": "medium",
+    "lastVerified": "2026-07-15",
+    "loop": {
+      "sensors": "Project documentation, RFIs, schedules, budgets, and site progress data (incl. a Track3D partnership for progress tracking).",
+      "context": "Institutional knowledge inside acquired owner's-rep firms — Brookwood dates to 1989.",
+      "intelligence": "Foundation Zero, the proprietary intelligence layer running inside acquired firms.",
+      "actuators": "Project managers and owner's representatives with decision authority in live projects.",
+      "feedback": "Project outcomes: schedule, budget, dispute and RFI rates.",
+      "outcome": "Owner's-representative duties on capital projects — professional responsibility for the client's result."
+    },
+    "acquisitions": [
+      {
+        "target": "Brookwood Group (owner's rep, est. 1989)",
+        "date": "2026",
+        "status": "closed"
+      },
+      {
+        "target": "BuildingWorks (construction data management)",
+        "date": "2026",
+        "status": "closed"
+      },
+      {
+        "target": "KP Reddy Co (AEC advisory and media)",
+        "date": "2026",
+        "status": "closed"
+      }
+    ],
+    "aiDeployment": {
+      "systems": [
+        "Foundation Zero (AI intelligence layer)"
+      ],
+      "status": "Early deployment inside acquired firms",
+      "evidence": "Launch press; General Catalyst investment note; Track3D partnership release."
+    },
+    "editorial": {
+      "qualifies": "Construction is the physical-world, context-dense terrain the thesis points at, and the owner's-rep seat is where project information concentrates. Three closed acquisitions at launch is unusually concrete for a company this young.",
+      "caveats": "Months old; Foundation Zero's production depth is unproven, and the name 'Zero RFI' is a thesis statement, not yet a measurement.",
+      "openQuestions": [
+        "What does Foundation Zero automate in live projects today?",
+        "Will future acquisitions extend beyond owner's rep into firms holding construction risk directly?"
+      ]
+    },
+    "sources": [
+      {
+        "label": "zero-rfi.com",
+        "url": "https://www.zero-rfi.com/",
+        "type": "company"
+      },
+      {
+        "label": "Launch coverage (NatLaw Review press release)",
+        "url": "https://natlawreview.com/press-releases/tech-veteran-kp-reddy-launches-ai-platform-company-transform-construction",
+        "type": "press"
+      },
+      {
+        "label": "General Catalyst investment note",
+        "url": "https://www.generalcatalyst.com/stories/our-investment-in-zero-rfi",
+        "type": "press"
+      },
+      {
+        "label": "Track3D partnership (GlobeNewswire)",
+        "url": "https://www.globenewswire.com/news-release/2026/07/14/3327023/0/en/Zero-RFI-and-Track3D-Partner-to-Bring-AI-powered-Construction-Progress-Tracking-to-Next-Generation-of-Owner-Representation.html",
+        "type": "press"
+      }
+    ],
+    "note": "Three firms acquired at launch (owner’s rep, construction data, AEC advisory); Foundation Zero is young."
+  },
+  {
+    "slug": "treeline",
+    "name": "Treeline",
+    "classification": "early-core",
+    "editorialRank": 15,
+    "descriptor": "a16z-backed operating MSP acquiring small IT providers into its automation-heavy platform.",
+    "summary": "Treeline is an operating managed-IT and security company that acquires small MSPs and folds them into what it calls its Modern IT Operating System — a software layer standardizing and automating IT, security, and compliance work, with AI agents the company says augment ~98% of user tickets. Andreessen Horowitz led its $25M Series A in March 2026; trade press reports three MSP acquisitions with more in progress, none publicly named.",
+    "website": "https://www.treeline.ai/",
+    "hq": "San Francisco, CA, US",
+    "founded": 2024,
+    "geography": "United States",
+    "vertical": "Managed IT services",
+    "parent": null,
+    "founders": [
+      {
+        "name": "Peter Doyle",
+        "role": "Co-founder & CEO"
+      },
+      {
+        "name": "Hussain Kader",
+        "role": "Co-founder"
+      }
+    ],
+    "investors": [
+      "Andreessen Horowitz ($25M Series A lead)",
+      "Hawktail"
+    ],
+    "scores": {
+      "operatingControl": 2,
+      "proprietaryContext": 2,
+      "actuatorControl": 2,
+      "liability": 2,
+      "productionAI": 1,
+      "maCompounding": 1
+    },
+    "scoreNotes": {
+      "productionAI": "The ~98% ticket-augmentation figure is the company's own; independent verification is absent.",
+      "maCompounding": "Three acquisitions reported by trade press but not named — we count what we can point to."
+    },
+    "confidence": "medium",
+    "lastVerified": "2026-07-15",
+    "loop": {
+      "sensors": "Tickets, alerts, and compliance telemetry across SMB client environments.",
+      "context": "Client-environment specifics folded in from each acquired MSP.",
+      "intelligence": "Modern IT Operating System: automated IT/security/compliance workflows, AI ticket handling and alert triage.",
+      "actuators": "In-house engineers and remote management tooling with change authority.",
+      "feedback": "Ticket resolution metrics, security posture, client retention.",
+      "outcome": "Managed, secured IT environments under ongoing contract."
+    },
+    "acquisitions": [
+      {
+        "target": "Three small MSPs (targets not publicly named)",
+        "date": "2025",
+        "status": "reported",
+        "note": "Per Channel Insider and Channelholic; two more reported in progress."
+      }
+    ],
+    "aiDeployment": {
+      "systems": [
+        "Modern IT Operating System"
+      ],
+      "status": "In production per company",
+      "evidence": "a16z investment announcement; channel trade coverage."
+    },
+    "editorial": {
+      "qualifies": "An operator-first MSP consolidator with credible automation claims and top-tier backing — the structure is right even while the public record stays thin.",
+      "caveats": "It describes itself as an operating MSP doing selective M&A rather than a holding company; acquisition targets are unnamed and the headline automation figure is self-reported.",
+      "openQuestions": [
+        "Which MSPs has it acquired?",
+        "What does '98% of tickets augmented' mean operationally?"
+      ]
+    },
+    "sources": [
+      {
+        "label": "treeline.ai",
+        "url": "https://www.treeline.ai/",
+        "type": "company"
+      },
+      {
+        "label": "a16z investment announcement",
+        "url": "https://a16z.com/announcement/investing-in-treeline/",
+        "type": "press"
+      },
+      {
+        "label": "Channel Insider analysis",
+        "url": "https://www.channelinsider.com/channel-business/channel-analysis/treeline-25m-ai-it-services-reset/",
+        "type": "news"
+      },
+      {
+        "label": "Channelholic on the buying strategy",
+        "url": "https://www.channelholic.news/p/treelines-buying",
+        "type": "news"
+      }
+    ],
+    "note": "Three MSP acquisitions reported, none named; automation figures are the company’s own."
+  },
+  {
+    "slug": "modus",
+    "name": "Modus",
+    "aka": [
+      "Modus Audit"
+    ],
+    "classification": "early-core",
+    "editorialRank": 16,
+    "descriptor": "AI-native audit technology plus stakes in CPA firms, under an alternative practice structure.",
+    "summary": "Modus builds AI-native audit technology and pairs it with acquisitions of or investments in audit-first CPA firms under an alternative practice structure — its one disclosed deal is an unnamed top-200 US accounting firm with more than $30M in revenue. Lightspeed led an $85M seed and Series A in April 2026.",
+    "website": "https://www.modusalliance.com/",
+    "hq": "New York, NY, US",
+    "founded": 2025,
+    "geography": "United States",
+    "vertical": "Accounting & tax",
+    "subverticals": [
+      "Audit"
+    ],
+    "parent": null,
+    "founders": [
+      {
+        "name": "Arush Jain",
+        "role": "Co-founder & CEO"
+      },
+      {
+        "name": "Pranav Pillai",
+        "role": "Co-founder & CTO"
+      },
+      {
+        "name": "Vinay Kasat",
+        "role": "Co-founder & COO"
+      }
+    ],
+    "investors": [
+      "Lightspeed Venture Partners ($85M)",
+      "Comma Capital",
+      "Garry Tan"
+    ],
+    "scores": {
+      "operatingControl": 1,
+      "proprietaryContext": 2,
+      "actuatorControl": 1,
+      "liability": 1,
+      "productionAI": 1,
+      "maCompounding": 1
+    },
+    "scoreNotes": {
+      "operatingControl": "Deals are framed as partnerships/investments; Modus Audit LLC is not itself a licensed CPA firm, and attest work must remain with licensed partners.",
+      "liability": "Audit opinions are signed by the partner firms — the sharpest liability in accounting stays one step removed."
+    },
+    "confidence": "medium",
+    "lastVerified": "2026-07-15",
+    "loop": {
+      "sensors": "Audit workpapers, client financial systems, and engagement documentation at partner firms.",
+      "context": "Audit judgment patterns — among the most codified yet exception-rich professional knowledge.",
+      "intelligence": "Proprietary AI-native audit platform automating procedures and risk assessment.",
+      "actuators": "Partner-firm audit teams using the platform inside engagements.",
+      "feedback": "Engagement efficiency, review findings, regulator outcomes over time.",
+      "outcome": "Audit opinions — signed by licensed partner firms, not by Modus itself."
+    },
+    "acquisitions": [
+      {
+        "target": "Undisclosed top-200 US accounting firm (>$30M revenue)",
+        "date": "2025",
+        "status": "closed",
+        "note": "Structured as a partnership/investment; terms undisclosed."
+      }
+    ],
+    "aiDeployment": {
+      "systems": [
+        "Unnamed AI-native audit platform"
+      ],
+      "status": "Deploying inside partner engagements",
+      "evidence": "Lightspeed investment note; CPA Practice Advisor and SiliconANGLE coverage."
+    },
+    "editorial": {
+      "qualifies": "Audit is a regulated deliverable with enormous context density, and Modus is explicitly building toward owned delivery — the $85M raise is sized for acquisitions.",
+      "caveats": "The alternative practice structure means the decisive dimensions — control, actuator authority, liability — currently sit at 1, not 2. Its sole deal target is unnamed, which we weight accordingly.",
+      "openQuestions": [
+        "Which firm did it acquire, and with what governance?",
+        "Can an APS deliver enough control for the loop to actually close?"
+      ]
+    },
+    "sources": [
+      {
+        "label": "modusalliance.com",
+        "url": "https://www.modusalliance.com/about",
+        "type": "company"
+      },
+      {
+        "label": "CPA Practice Advisor on the $85M",
+        "url": "https://www.cpapracticeadvisor.com/2026/04/07/modus-raises-85-million-in-funding-for-ai-native-accounting-technology/181119/",
+        "type": "news"
+      },
+      {
+        "label": "Lightspeed investment note",
+        "url": "https://lsvp.com/stories/building-the-worlds-first-ai-native-audit-technology-our-investment-in-modus/",
+        "type": "press"
+      }
+    ],
+    "note": "One undisclosed top-200 CPA firm deal; $85M led by Lightspeed."
+  },
+  {
+    "slug": "e4n",
+    "name": "e4n",
+    "aka": [
+      "e4n Group"
+    ],
+    "classification": "early-core",
+    "editorialRank": 17,
+    "descriptor": "Operator-led platform partnering with US MSPs, launched with Katalyst as its founding operating company.",
+    "summary": "e4n is an operator-led platform — its CEO is 30-year Xerox veteran Hervé Tessler — that acquires and partners with US managed-IT and cybersecurity businesses, adding shared capabilities and AI-enabled workflows for tickets, sales, and security operations while keeping local leadership. Its US platform launched in May 2026 through a partnership with Katalyst, an IT services provider in the Carolinas.",
+    "website": "https://e4ngroup.com/",
+    "hq": "New York, NY, US",
+    "founded": null,
+    "geography": "United States",
+    "vertical": "Managed IT services",
+    "subverticals": [
+      "Cybersecurity"
+    ],
+    "parent": null,
+    "founders": [
+      {
+        "name": "Hervé Tessler",
+        "role": "Co-founder & CEO (ex-Xerox, ex-Noventiq)"
+      },
+      {
+        "name": "Raphael Weil",
+        "role": "Chief Investment Officer"
+      }
+    ],
+    "investors": [
+      "Undisclosed ($12.5M seed reported by funding trackers)"
+    ],
+    "scores": {
+      "operatingControl": 1,
+      "proprietaryContext": 1,
+      "actuatorControl": 1,
+      "liability": 2,
+      "productionAI": 1,
+      "maCompounding": 1
+    },
+    "scoreNotes": {
+      "operatingControl": "The Katalyst deal is framed as a partnership making it e4n's founding operating company, with its CEO retaining equity — control terms are not public.",
+      "liability": "Managed-IT obligations to Katalyst's clients are real, whoever holds the equity."
+    },
+    "confidence": "low",
+    "lastVerified": "2026-07-15",
+    "loop": {
+      "sensors": "Service tickets, sales pipeline, and SOC telemetry at operating companies.",
+      "context": "Client-environment knowledge within Katalyst and future operating companies.",
+      "intelligence": "AI-enabled workflows described for tickets, sales, and security operations; no named products.",
+      "actuators": "Operating-company engineers and security staff.",
+      "feedback": "Service and security outcomes across the platform.",
+      "outcome": "Managed and secured client IT environments."
+    },
+    "acquisitions": [
+      {
+        "target": "Katalyst (IT services, the Carolinas)",
+        "date": "2026-05",
+        "status": "closed",
+        "note": "Founding operating company; framed as a partnership with the CEO retaining equity."
+      }
+    ],
+    "aiDeployment": {
+      "systems": [
+        "Unnamed AI-enabled workflows (tickets, sales, SOC)"
+      ],
+      "status": "Described; early",
+      "evidence": "Launch release; ChannelE2E interview coverage."
+    },
+    "editorial": {
+      "qualifies": "The operator pedigree is unusual — a global MSP chief executive running the playbook — and the first platform company is real and named.",
+      "caveats": "The public record is thin: no confirmed investors, founding date, or control terms. Most dimensions score 1 pending evidence; the classification leans on structure and stated intent.",
+      "openQuestions": [
+        "What stake does e4n hold in Katalyst?",
+        "What AI is actually running inside Katalyst's service delivery today?"
+      ]
+    },
+    "sources": [
+      {
+        "label": "e4ngroup.com",
+        "url": "https://e4ngroup.com/",
+        "type": "company"
+      },
+      {
+        "label": "US platform launch (PR Newswire)",
+        "url": "https://www.prnewswire.com/news-releases/e4n-launches-its-us-platform-through-partnership-with-katalyst-302762512.html",
+        "type": "press"
+      },
+      {
+        "label": "ChannelE2E on the Katalyst plan",
+        "url": "https://www.channele2e.com/news/inside-katalysts-plan-to-build-a-security-first-ai-enabled-msp-platform",
+        "type": "news"
+      }
+    ],
+    "note": "Katalyst is its founding operating company; control terms undisclosed."
+  }
+]

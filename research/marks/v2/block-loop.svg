@@ -1,0 +1,8 @@
+<svg viewBox="0 0 220 220" xmlns="http://www.w3.org/2000/svg">
+  <rect x="30" y="30" width="70" height="70" fill="#191813"/>
+  <rect x="120" y="120" width="70" height="70" fill="#C34F1F"/>
+  <path d="M99 65H155V108" fill="none" stroke="#191813" stroke-width="8" stroke-linejoin="miter"/>
+  <path d="M121 155H65V112" fill="none" stroke="#191813" stroke-width="8" stroke-linejoin="miter"/>
+  <path d="M155 121L145 106H165Z" fill="#191813"/>
+  <path d="M65 99L75 114H55Z" fill="#191813"/>
+</svg>

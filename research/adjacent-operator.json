@@ -1,0 +1,427 @@
+[
+  {
+    "slug": "integral",
+    "name": "Integral",
+    "classification": "operator",
+    "editorialRank": 18,
+    "descriptor": "Berlin firm that itself delivers AI-driven accounting, payroll, and tax to German SMEs.",
+    "summary": "Integral delivers accounting, bookkeeping, payroll, and tax services to German SMEs itself — an AI-driven platform handling categorization and integrations across 100+ German banks, combined with in-house licensed tax professionals through Integral Tax GmbH. It has made one capability acquisition, payroll provider cleverlohn, in November 2025, but grows primarily organically. General Catalyst and Cherry Ventures back it with ~€12M.",
+    "website": "https://www.integral.de/en",
+    "hq": "Berlin, Germany",
+    "founded": 2024,
+    "geography": "Germany",
+    "vertical": "Accounting & tax",
+    "subverticals": [
+      "Payroll",
+      "Bookkeeping"
+    ],
+    "parent": null,
+    "founders": [
+      {
+        "name": "Lukas Zörner",
+        "role": "Co-founder & CEO"
+      },
+      {
+        "name": "Anil Can Baykal",
+        "role": "Co-founder"
+      }
+    ],
+    "investors": [
+      "General Catalyst",
+      "Cherry Ventures",
+      "Puzzle Ventures"
+    ],
+    "scores": {
+      "operatingControl": 2,
+      "proprietaryContext": 2,
+      "actuatorControl": 2,
+      "liability": 2,
+      "productionAI": 1,
+      "maCompounding": 1
+    },
+    "scoreNotes": {
+      "liability": "Reserved German tax tasks run through its own licensed Wirtschaftsprüfungsgesellschaft — the liability is in-house.",
+      "maCompounding": "One closed acquisition (cleverlohn); the growth engine is organic client acquisition, which is why this is classified operator rather than rollup."
+    },
+    "confidence": "high",
+    "lastVerified": "2026-07-15",
+    "loop": {
+      "sensors": "Client transaction streams from 100+ bank and payment integrations (Qonto, Stripe, PayPal).",
+      "context": "SME financial histories and German tax specifics accumulated through delivery.",
+      "intelligence": "AI-driven bookkeeping: automated transaction categorization and workflow routing.",
+      "actuators": "In-house tax professionals and the platform itself filing and processing.",
+      "feedback": "Filing outcomes, error rates, client growth.",
+      "outcome": "Compliant German bookkeeping, payroll, and tax deliverables owed directly to clients."
+    },
+    "acquisitions": [
+      {
+        "target": "cleverlohn (digital payroll and HR services)",
+        "date": "2025-11",
+        "status": "closed",
+        "note": "Continues operating as an independent brand under Integral's ownership."
+      }
+    ],
+    "aiDeployment": {
+      "systems": [
+        "Unnamed AI bookkeeping/categorization platform"
+      ],
+      "status": "In production — it is the delivery mechanism",
+      "evidence": "tech.eu and EU-Startups coverage; General Catalyst's Europe services thesis note."
+    },
+    "editorial": {
+      "qualifies": "Integral owns the full loop — clients, data, licensed delivery, liability — and AI is the production system, not a bolt-on. It is the directory's reference case for the cybernetic operator: everything but the acquisition engine.",
+      "caveats": "One acquisition doesn't make a rollup; if M&A becomes the growth strategy (General Catalyst frames it that way), the classification moves.",
+      "openQuestions": [
+        "Is cleverlohn the start of an acquisition strategy or a one-off capability purchase?",
+        "How far can the licensed-delivery structure scale across Europe?"
+      ]
+    },
+    "sources": [
+      {
+        "label": "integral.de",
+        "url": "https://www.integral.de/en",
+        "type": "company"
+      },
+      {
+        "label": "tech.eu on the cleverlohn acquisition",
+        "url": "https://tech.eu/2025/11/19/integral-acquires-cleverlohn-and-secures-funding-to-advance-its-ai-accounting-and-payroll-platform/",
+        "type": "news"
+      },
+      {
+        "label": "General Catalyst on Europe's AI services",
+        "url": "https://www.generalcatalyst.com/stories/europes-ai-transformation-in-services",
+        "type": "press"
+      }
+    ],
+    "note": "Delivers German SME accounting itself; one small acquisition (cleverlohn)."
+  },
+  {
+    "slug": "beacon",
+    "name": "Beacon",
+    "aka": [
+      "Beacon Software"
+    ],
+    "classification": "adjacent",
+    "editorialRank": 19,
+    "descriptor": "Permanent acquirer of 30+ vertical software businesses, equipping them with a shared AI stack.",
+    "summary": "Beacon is a Toronto-based permanent holding company that has acquired more than 30 mission-critical vertical software businesses — at times roughly one per week — and equips them with a shared AI operating stack. It has raised over $550M from General Catalyst, Lightspeed, D1, and HarbourVest at a reported $1.4B valuation, and is routinely framed as an AI-era Constellation Software.",
+    "website": "https://beacon.inc/",
+    "hq": "Toronto, Canada",
+    "founded": 2024,
+    "geography": "North America",
+    "vertical": "Vertical software",
+    "parent": null,
+    "founders": [
+      {
+        "name": "Nilam Ganenthiran",
+        "role": "Co-founder & CEO (former President, Instacart)"
+      },
+      {
+        "name": "Divya Gupta",
+        "role": "Co-founder (former Sequoia partner)"
+      }
+    ],
+    "investors": [
+      "General Catalyst",
+      "Lightspeed",
+      "D1 Capital",
+      "HarbourVest",
+      "Intrepid Growth Partners"
+    ],
+    "scores": {
+      "operatingControl": 2,
+      "proprietaryContext": 2,
+      "actuatorControl": 1,
+      "liability": 0,
+      "productionAI": 1,
+      "maCompounding": 2
+    },
+    "scoreNotes": {
+      "actuatorControl": "Its products automate parts of customers' workflows, but the customer's own operation executes the work.",
+      "liability": "Software obligations, not service outcomes — Beacon's customers still own their results. This is the dimension that makes it adjacent."
+    },
+    "confidence": "high",
+    "lastVerified": "2026-07-15",
+    "loop": {
+      "sensors": "Workflow data flowing through 30+ mission-critical vertical software products.",
+      "context": "Deep vertical workflow context — schemas, edge cases, usage patterns — without owning the operations themselves.",
+      "intelligence": "Shared AI operating stack deployed across the portfolio; cited working relationships with major AI labs.",
+      "actuators": "Limited: features that automate steps inside customers' processes.",
+      "feedback": "Product usage and retention, not service outcomes.",
+      "outcome": "Software that customers use to run their own operations — the outcome stays with the customer."
+    },
+    "acquisitions": [
+      {
+        "target": "SnailWorks (direct-mail tracking)",
+        "date": "2025-08",
+        "status": "closed"
+      },
+      {
+        "target": "Let's Camp (campground booking)",
+        "date": "2025",
+        "status": "closed",
+        "note": "Date not individually announced."
+      },
+      {
+        "target": "VieFUND (mutual-fund dealer back office)",
+        "date": "2025",
+        "status": "closed",
+        "note": "Date not individually announced."
+      },
+      {
+        "target": "Connixt (enterprise maintenance software)",
+        "date": "2026",
+        "status": "closed",
+        "note": "Date not individually announced."
+      },
+      {
+        "target": "30+ total vertical software businesses",
+        "date": "2024",
+        "status": "reported",
+        "note": "Aggregate per BetaKit and company statements."
+      }
+    ],
+    "aiDeployment": {
+      "systems": [
+        "Shared AI operating stack (unnamed)"
+      ],
+      "status": "Rolling out across portfolio",
+      "evidence": "BetaKit and Business Wire funding coverage."
+    },
+    "editorial": {
+      "qualifies": "The strongest adjacent case: real permanent ownership, real M&A velocity, real vertical context. If Beacon ever moves down the stack into operating the services its software coordinates, it would re-classify overnight.",
+      "caveats": "It owns the workflow layer, not the service operation — customers keep the liability and the outcome. By this directory's definition that is adjacent, however large the numbers get.",
+      "openQuestions": [
+        "Does the shared AI stack change what the products do, or how they're built?",
+        "Any signs of forward integration into operations?"
+      ]
+    },
+    "sources": [
+      {
+        "label": "beacon.inc",
+        "url": "https://beacon.inc/",
+        "type": "company"
+      },
+      {
+        "label": "BetaKit on the $250M Series B",
+        "url": "https://betakit.com/beacon-raises-250-million-series-b-to-buy-and-equip-main-street-businesses-with-ai/",
+        "type": "news"
+      },
+      {
+        "label": "BetaKit on the $225M Series C",
+        "url": "https://betakit.com/ai-rollup-company-beacon-closes-225-million-series-c-round/",
+        "type": "news"
+      },
+      {
+        "label": "Series B release (Business Wire)",
+        "url": "https://www.businesswire.com/news/home/20251102570562/en/Beacon-Software-Raises-$250-Million-Series-B-to-Transform-Real-World-Industries-With-AI",
+        "type": "press"
+      }
+    ],
+    "note": "30+ vertical software acquisitions; owns workflows, not service outcomes."
+  },
+  {
+    "slug": "circeus",
+    "name": "Circeus",
+    "aka": [
+      "Shop Circle"
+    ],
+    "classification": "adjacent",
+    "editorialRank": 20,
+    "descriptor": "London AI-native software holdco (rebranded from Shop Circle) with 18 acquisitions and a central AI layer.",
+    "summary": "Circeus — the 2026 rebrand and umbrella of Shop Circle, founded in 2021 — permanently acquires vertical B2B software businesses, 18 in four years serving 200,000+ businesses, and connects them to a centralized AI engineering capability it calls SCAIL. The company claims AI now handles 60–80% of customer-service conversations in several products.",
+    "website": "https://circeus.com/",
+    "hq": "London, UK",
+    "founded": 2021,
+    "geography": "Europe",
+    "vertical": "Vertical software",
+    "parent": null,
+    "founders": [
+      {
+        "name": "Luca Cartechini",
+        "role": "Co-founder & CEO"
+      },
+      {
+        "name": "Gian Maria Gramondi",
+        "role": "Co-founder & COO"
+      }
+    ],
+    "investors": [
+      "NFX",
+      "QED Investors",
+      "Nextalia",
+      "645 Ventures",
+      "EBRD",
+      "i80 Group (credit)"
+    ],
+    "scores": {
+      "operatingControl": 2,
+      "proprietaryContext": 2,
+      "actuatorControl": 1,
+      "liability": 0,
+      "productionAI": 1,
+      "maCompounding": 2
+    },
+    "scoreNotes": {
+      "liability": "Sells software; customers' operations and outcomes remain their own.",
+      "productionAI": "The 60–80% support-automation figure applies to its own product support — real production AI, but in the software business's loop, not a customer's service loop."
+    },
+    "confidence": "high",
+    "lastVerified": "2026-07-15",
+    "loop": {
+      "sensors": "Usage and workflow data across 18 acquired software products.",
+      "context": "Vertical workflow context across e-commerce and B2B niches.",
+      "intelligence": "SCAIL — an AI operating layer connecting data across the portfolio, plus a central AI engineering team.",
+      "actuators": "Product features and automated support within its own software business.",
+      "feedback": "Retention, support-automation rates, portfolio revenue.",
+      "outcome": "Software products; the customer's underlying operation stays the customer's."
+    },
+    "acquisitions": [
+      {
+        "target": "Encodian (Microsoft Power Platform / document automation)",
+        "date": "2026",
+        "status": "closed"
+      },
+      {
+        "target": "KrakenD (API gateway)",
+        "date": "",
+        "status": "closed",
+        "note": "Listed as portfolio; date not public."
+      },
+      {
+        "target": "18 total acquisitions since 2021",
+        "date": "2021",
+        "status": "reported",
+        "note": "Mostly made under the Shop Circle brand; not individually named in launch coverage."
+      }
+    ],
+    "aiDeployment": {
+      "systems": [
+        "SCAIL (portfolio AI layer)"
+      ],
+      "status": "In production within portfolio operations",
+      "evidence": "Rebrand/launch coverage; TechFundingNews analysis."
+    },
+    "editorial": {
+      "qualifies": "A disciplined software consolidator with a genuinely centralized AI capability and verified deal velocity.",
+      "caveats": "Owns workflow software and context, not the customer's service operation or outcome — the actuator and liability tests keep it adjacent.",
+      "openQuestions": [
+        "Which 18 businesses does it own?",
+        "Does SCAIL ever act in customers' operations, or only in Circeus's own?"
+      ]
+    },
+    "sources": [
+      {
+        "label": "circeus.com",
+        "url": "https://circeus.com/",
+        "type": "company"
+      },
+      {
+        "label": "Launch/EBRD financing (Pulse2)",
+        "url": "https://pulse2.com/circeus-announces-launch-and-new-equity-financing-from-ebrd/amp/",
+        "type": "news"
+      },
+      {
+        "label": "Encodian acquisition (TechFundingNews)",
+        "url": "https://techfundingnews.com/circeus-acquires-encodian-microsoft-power-platform/",
+        "type": "news"
+      },
+      {
+        "label": "Dealroom on the rebrand",
+        "url": "https://app.dealroom.co/news/note/shop-circle-rebrands-as-circeus-raises-ebrd-backing-to-fuel-ai-software-roll-ups",
+        "type": "aggregator"
+      }
+    ],
+    "note": "18 software acquisitions since 2021; rebranded from Shop Circle."
+  },
+  {
+    "slug": "helium-ventures",
+    "name": "Helium Ventures",
+    "classification": "adjacent",
+    "editorialRank": 21,
+    "descriptor": "SF holdco by the ex-Stilt founders, acquiring small venture-backed vertical software businesses.",
+    "summary": "Helium Ventures, founded in 2025 by Stilt co-founders Rohit Mittal and Priyank Singh, acquires and operates venture-backed vertical software businesses in the roughly $500K–$3M revenue range — InsurGrid (insurance data, January 2026) and Maroo (payments for wedding businesses, April 2026) are its closed deals so far.",
+    "website": "https://www.heliumventures.co/",
+    "hq": "San Francisco, CA, US",
+    "founded": 2025,
+    "geography": "United States",
+    "vertical": "Vertical software",
+    "parent": null,
+    "founders": [
+      {
+        "name": "Rohit Mittal",
+        "role": "Co-founder & CEO (co-founded Stilt)"
+      },
+      {
+        "name": "Priyank Singh",
+        "role": "Co-founder & CTO (co-founded Stilt)"
+      }
+    ],
+    "investors": [],
+    "scores": {
+      "operatingControl": 2,
+      "proprietaryContext": 1,
+      "actuatorControl": 1,
+      "liability": 0,
+      "productionAI": 0,
+      "maCompounding": 2
+    },
+    "scoreNotes": {
+      "productionAI": "'AI-native' positioning appears in its press releases; no named systems or deployment evidence yet.",
+      "liability": "Software products; customer outcomes remain with customers."
+    },
+    "confidence": "high",
+    "lastVerified": "2026-07-15",
+    "loop": {
+      "sensors": "Product and workflow data within acquired software businesses.",
+      "context": "Niche vertical data (insurance policies, event-business payments).",
+      "intelligence": "Not yet publicly described beyond positioning.",
+      "actuators": "Product automation within its own software.",
+      "feedback": "Product retention and portfolio performance.",
+      "outcome": "Software for customers who own their own operations."
+    },
+    "acquisitions": [
+      {
+        "target": "InsurGrid (insurance policy data platform)",
+        "date": "2026-01",
+        "status": "closed"
+      },
+      {
+        "target": "Maroo (payments for wedding/event businesses)",
+        "date": "2026-04",
+        "status": "closed"
+      }
+    ],
+    "aiDeployment": {
+      "systems": [],
+      "status": "Positioning stated; no named systems",
+      "evidence": "Press releases only."
+    },
+    "editorial": {
+      "qualifies": "A real micro-acquirer with two closed, named deals within months — the smallest and most verifiable end of the adjacent spectrum.",
+      "caveats": "No evidence yet of AI in production anywhere in the portfolio; on current evidence this is a software micro-holdco with AI-era branding.",
+      "openQuestions": [
+        "What does 'AI-native' mean in the operating model?",
+        "Is there outside capital behind the holdco?"
+      ]
+    },
+    "sources": [
+      {
+        "label": "heliumventures.co",
+        "url": "https://www.heliumventures.co/",
+        "type": "company"
+      },
+      {
+        "label": "InsurGrid acquisition (PR Newswire)",
+        "url": "https://www.prnewswire.com/news-releases/helium-ventures-acquires-insurgrid-leading-insurance-data-platform-for-pc-agents-302666592.html",
+        "type": "press"
+      },
+      {
+        "label": "Maroo acquisition (PR Newswire)",
+        "url": "https://www.prnewswire.com/news-releases/helium-ventures-acquires-maroo-business-management-and-payments-platform-for-creative-and-event-businesses-302735646.html",
+        "type": "press"
+      }
+    ],
+    "note": "Two closed micro-acquisitions (InsurGrid, Maroo); no named AI systems."
+  }
+]
