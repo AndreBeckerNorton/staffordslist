@@ -1,8 +1,7 @@
 # Stafford's List
 
 A directory of cybernetic rollups — companies that acquire operating businesses
-and connect AI directly to service delivery. Sibling of
-[Deming's List](https://demingslist.com). Named for Stafford Beer; the term
+and connect AI directly to service delivery. Named for Stafford Beer; the term
 comes from Soren Larson's
 ["Cybernetic Arbitrage"](https://hypersoren.xyz/posts/cybernetic-arbitrage/).
 
@@ -19,7 +18,7 @@ any static host (GitHub Pages works as-is; `.nojekyll` is included).
 - **Custom domain:** the site currently lives at
   https://andrebeckernorton.github.io/staffordslist/ and the `canonical`,
   `og:url`, and `og:image` metas point there. When a real domain is
-  registered, add a `CNAME` file (like demingslist), update those metas,
+  registered, add a `CNAME` file, update those metas,
   and change the 404 page's home link from `/staffordslist/` back to `/`.
 
 ## The mark
